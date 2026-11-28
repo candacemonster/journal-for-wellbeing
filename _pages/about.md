@@ -21,7 +21,7 @@ comments: false
     <p>Lightweight, privacy-respecting analytics help me see what’s useful (no invasive tracking). Some outbound links may be affiliate (e.g. Bookshop.org, an occasional eBay find). They help cover hosting & domain. Nothing is paywalled. Nothing is secretly sponsored. If that ever changes, it will be labeled plainly.</p>
 
     <h4 class="mt-5">Who’s behind it</h4>
-    <p>It’s mostly one person, but the voice is more “fellow journaler” than “expert.” Posts might sometimes reflect conversations with others, quotes from books, or shared insights from the quiet practice of paying attention. No coaching funnel. No “10x” promise. Pens, pages, repetition. That’s it.</p>
+    <p>It’s mostly one person, but the voice is more “fellow journaler” than “expert.” Posts might sometimes reflect conversations with others, quotes from books, or shared insights from the quiet practice of paying attention. No coaching funnel. No “10x” promise. Pens, pages, repetition. That’s it. The writing here is under the pen name Willow Pages.</p>
 
     <h4 class="mt-5">If you’re new (optional starting points)</h4>
     <ul>
@@ -33,14 +33,14 @@ comments: false
     </ul>
 
     <h4 class="mt-5">Colophon</h4>
-    <p>Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a>. Theme began as <a href="https://github.com/wowthemesnet/mediumish-theme-jekyll" target="_blank" rel="noopener noreferrer">Mediumish</a> (WowThemes) and was softened, with fewer distractions and a quieter palette. Hosted on GitHub Pages. Some GIFs will gradually be replaced where they slow pages.</p>
+    <p>Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a>. Theme began as <a href="https://github.com/wowthemesnet/mediumish-theme-jekyll" target="_blank" rel="noopener noreferrer">Mediumish</a> (WowThemes) and was softened, with fewer distractions and a quieter palette. Hosted on GitHub Pages.</p>
     <p class="mt-2"><a href="{{ '/colophon/' | relative_url }}">Read the full colophon →</a></p>
 
     <h4 class="mt-5">Use & sharing</h4>
     <p>Quote or share short excerpts with a link back. Please don’t repost full articles elsewhere. If you build something from an idea here, a small nod is appreciated.</p>
 
     <p class="text-muted small mt-4">
-      Last updated: July 19, 2025 (content & transparency reviewed).<br>
+      Last updated: November 28, 2026 (content & transparency reviewed).<br>
       © {{ site.time | date: '%Y' }} Journal for Wellbeing.
     </p>
 
