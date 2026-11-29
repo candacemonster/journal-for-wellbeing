@@ -23,7 +23,7 @@ Therapists and mental health organizations often recommend journaling between se
 - Track progress over time, especially on rough days
 - Gather questions or events you want to bring into therapy
 
-Studies and clinical guidance note that journaling between sessions can deepen insight and make your time in therapy more effective, as long as it feels manageable.
+Journaling between sessions can deepen insight and make your time in therapy more effective, as long as it feels manageable.
 
 ## What a therapy journal is (and is not)
 

@@ -106,7 +106,7 @@ These prompts can be used at any stage, immediate, in-the-thick-of-it anger, slo
 
 ### When Anger Needs More Than the Page
 
-If your anger is chronic, intense, and affecting your relationships, work, or sense of self, journaling alone is likely not sufficient. Anger management therapy, particularly approaches grounded in cognitive-behavioural therapy (CBT), dialectical behaviour therapy (DBT), or emotionally focused approaches, can provide the professional support and skill-building that the notebook cannot.
+If your anger is chronic, intense, and affecting your relationships, work, or sense of self, journaling alone is likely not sufficient. Anger management therapy, particularly approaches grounded in cognitive-behavioural therapy (CBT), dialectical behavior therapy (DBT), or emotionally focused approaches, can provide the professional support and skill-building that the notebook cannot.
 
 A few signs it might be time to reach out:
 - Your anger feels out of proportion and you cannot understand why
@@ -120,7 +120,7 @@ You do not have to manage anger alone. The page can hear you while you figure ou
 
 ### A Closing Note
 
-Anger is often the least compassion-invited emotion, the one that gets labelled "difficult" or "unreasonable" before anyone asks what it is actually trying to say. What would it mean to hear your own anger with the same patience you would offer a friend in distress?
+Anger is often the least compassion-invited emotion, the one that gets labeled "difficult" or "unreasonable" before anyone asks what it is actually trying to say. What would it mean to hear your own anger with the same patience you would offer a friend in distress?
 
 If anger is arising in relationships, [journaling for relationships]({{ site.baseurl }}/journaling-for-relationships/) looks at that specific terrain. Underneath anger there is often anxiety: [journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/) and [journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) can both help with what sits below the surface.
 

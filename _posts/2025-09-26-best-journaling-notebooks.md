@@ -12,7 +12,7 @@ featured: false
 hidden: false
 ---
 
-It should not matter what you write in. A £2 spiral pad and a leaking biro should produce the same honest words as a linen-covered Leuchtturm.
+It should not matter what you write in. A $2 spiral pad and a leaky pen should produce the same honest words as a linen-covered Leuchtturm.
 
 And yet.
 
@@ -72,7 +72,7 @@ The *Rhodia Webnotebook* is a step up in paper quality at 90gsm, with an ink-fri
 
 A plain *Moleskine Classic Softcover* is less precious than the hardcover version, which actually makes it easier to use freely. The soft cover signals "this is for everyday use" rather than "this is an archive." The 70gsm paper is light but adequate for ballpoint and pencil.
 
-*Paperage lined journals* are significantly more affordable, available in soothing colours, and perfectly functional for daily journaling. There is genuine value in having a notebook that does not feel too expensive to fill with imperfect, messy entries.
+*Paperage lined journals* are significantly more affordable, available in soothing colors, and perfectly functional for daily journaling. There is genuine value in having a notebook that does not feel too expensive to fill with imperfect, messy entries.
 
 **For anxiety, overthinking, or blank-page fear**
 

@@ -11,7 +11,7 @@ permalink: /colophon/
 The base theme is [Mediumish](https://github.com/wowthemesnet/mediumish-theme-jekyll) by WowThemes, customized for clarity, whitespace, and calm reading.
 
 Typography uses Google Fonts:
-- **Righteous** for headings
+- **Lora** for headings
 - **Merriweather** for body text
 
 There’s no JavaScript framework. Just HTML, CSS, and a bit of Liquid.

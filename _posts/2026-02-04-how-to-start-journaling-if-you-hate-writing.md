@@ -18,7 +18,7 @@ If journaling advice makes you feel pressured or tired, you are not alone. The f
 
 ### Why Journaling Helps, Even If You Hate Writing
 
-Research suggests that expressive practices, whether written, spoken, or visual, can help you organize overwhelming thoughts, recognize patterns, reduce distress, and build emotional awareness over time. The act of externalizing what is inside you, in whatever format feels tolerable, is what creates the benefit. Writing is just one path.
+Research suggests that expressive writing can help you organize overwhelming thoughts, recognize patterns, reduce distress, and build emotional awareness over time. Spoken and visual formats may offer similar benefits, though the evidence is strongest for writing. The act of externalizing what is inside you, in whatever format feels tolerable, is what creates the benefit. Writing is just one path.
 
 ---
 
@@ -32,7 +32,7 @@ You might record for 2 to 5 minutes at the end of the day, or whenever something
 
 ### Micro Journaling (One Line or One Word Per Day)
 
-Micro journaling involves writing just one sentence, one word, or one short phrase per day — and [one-sentence prompts for tired days]({{ site.baseurl }}/one-sentence-journal-prompts-busy-tired-days/) can take even that pressure off. in a tiny notebook or calendar. For example, "Today was heavy," or "Anxious but okay," or simply "Tired." This format takes 10 seconds and still gives you a record of your inner weather over time.
+Micro journaling involves writing just one sentence, one word, or one short phrase per day — and [one-sentence prompts for tired days]({{ site.baseurl }}/one-sentence-journal-prompts-busy-tired-days/) can take even that pressure off, in a tiny notebook or calendar. For example, "Today was heavy," or "Anxious but okay," or simply "Tired." This format takes 10 seconds and still gives you a record of your inner weather over time.
 
 You can use a small pocket calendar, a notes app, or a Q&A journal that provides a one-line prompt each day. The pressure is off, and you can still notice patterns when you look back.
 

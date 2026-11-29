@@ -19,7 +19,7 @@ A ritual is just a few repeated cues that tell your nervous system: *we can soft
 
 ### Why Ritual Helps
 
-Neuroscience tells us that habits anchored to specific sensory cues (like scent, song, or light) are more likely to stick, and that these cues can literally help your brain shift into a more grounded, relaxed state. (See Dr. BJ Fogg’s work on tiny habits, and Dr. Stephen Porges on safety signals.)
+Habits anchored to a specific sensory cue, like a scent, a song, or a certain light, are easier to keep, and the cue itself can help you settle into a calmer state.
 
 Creating a ritual, however small, signals: "This is a safe pause. It's worth returning."
 
@@ -71,4 +71,4 @@ A gentle array of grounding practices lives [here]({{ site.baseurl }}/daily-grou
 
 ---
 
-**What does your softest ritual look like? Feel free to share, or simply let it be your own, sacred routine.**
+**What does your softest ritual look like? Let it be your own, sacred routine.**

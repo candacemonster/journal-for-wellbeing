@@ -6,7 +6,7 @@ categories: [journal, practice, wellbeing]
 tags: [voice-journaling, audio-journaling, journaling, mental-health, ADHD, alternatives, accessibility, self-care]
 image: assets/images/voice-journaling.svg
 description: "Voice journaling offers all the benefits of expressive writing with none of the blank-page friction. A guide to getting started, choosing tools, and building the habit."
-excerpt: "If writing feels like a barrier, speaking might be your way in. Voice journaling is a genuine, researched alternative to written journaling, ideal for ADHD, physical limitations, or anyone who finds words come more easily when spoken than when typed."
+excerpt: "If writing feels like a barrier, speaking might be your way in. Voice journaling is a genuine alternative to written journaling, ideal for ADHD, physical limitations, or anyone who finds words come more easily when spoken than when typed, though most of the research so far is on writing rather than speaking."
 date: 2026-03-16 07:58:32 +0000
 featured: false
 hidden: false
@@ -48,7 +48,7 @@ This works more like traditional journaling: you choose a prompt or structure an
 
 ### Apps and Tools
 
-**Built-in voice memos**: Every smartphone has a voice recording app. These work perfectly well, though the files can pile up without labelling.
+**Built-in voice memos**: Every smartphone has a voice recording app. These work perfectly well, though the files can pile up without labeling.
 
 **Otter.ai**: Transcribes voice recordings to text in real time. This bridges voice and written journaling, you speak it and end up with a written record.
 

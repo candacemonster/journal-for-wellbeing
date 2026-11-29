@@ -63,7 +63,7 @@ Seeing both side by side can help you remember that even hard days often include
 
 ### Idea 4: Tiny Joys or "Glimmers"
 
-Glimmers are small moments that feel okay or pleasant, even in difficult seasons. You might add a daily line:
+Glimmers, a term from Deb Dana's work on polyvagal theory, are small moments that feel okay or pleasant, even in difficult seasons. You might add a daily line:
 
 **"One small good thing:"**
 

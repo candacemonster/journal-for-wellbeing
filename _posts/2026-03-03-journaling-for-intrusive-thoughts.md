@@ -16,7 +16,7 @@ Intrusive thoughts are thoughts that arrive unbidden and feel deeply wrong. They
 
 What makes intrusive thoughts so distressing is that the mind treats them as significant. If the thought keeps returning, it must mean something. If you had that image, it must say something about who you are.
 
-Neither of those conclusions is correct. Intrusive thoughts are experienced by the vast majority of people. Research by psychologists including Stanley Rachman and Adam Radomsky found that intrusive unwanted thoughts are nearly universal, the difference between ordinary intrusive thoughts and OCD is not the content of the thought but the significance attributed to it and the behaviours used to manage it.
+Neither of those conclusions is correct. Intrusive thoughts are experienced by the vast majority of people. Research by psychologists including Stanley Rachman and Adam Radomsky found that intrusive unwanted thoughts are nearly universal, the difference between ordinary intrusive thoughts and OCD is not the content of the thought but the significance attributed to it and the behaviors used to manage it.
 
 This matters for journaling because the wrong kind of journaling can make intrusive thoughts significantly worse.
 
@@ -65,6 +65,6 @@ Many people feel profound shame about their intrusive thoughts, partly because t
 
 ### When to Seek Professional Support
 
-If intrusive thoughts are significantly disruptive to your daily life, are accompanied by compulsive behaviours or avoidances, or if you are struggling to distinguish between intrusive thoughts and genuine intentions or plans, please do seek professional support. OCD is highly treatable with the right therapeutic approach (ERP in particular has the strongest evidence base), and a good therapist can help you develop a journaling practice that supports rather than interferes with treatment.
+If intrusive thoughts are significantly disruptive to your daily life, are accompanied by compulsive behaviors or avoidances, or if you are struggling to distinguish between intrusive thoughts and genuine intentions or plans, please do seek professional support. OCD is highly treatable with the right therapeutic approach (ERP in particular has the strongest evidence base), and a good therapist can help you develop a journaling practice that supports rather than interferes with treatment.
 
 The journal is one tool. For intrusive thoughts at clinical levels, it works best as part of a larger, supported approach. [Journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/) covers how anxious thought patterns interact with a writing practice. If you work with a therapist, [keeping a therapy journal between sessions]({{ site.baseurl }}/therapy-journal-between-sessions/) describes a structured approach that supports that work. And if you want to understand when journaling can backfire, [can journaling make anxiety worse]({{ site.baseurl }}/can-journaling-make-anxiety-worse/) addresses exactly that.

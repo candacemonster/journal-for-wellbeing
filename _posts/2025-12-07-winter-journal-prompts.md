@@ -26,7 +26,7 @@ Winter journaling tends toward depth and interiority in a way that summer writin
 
 It is also, for many people, the most emotionally complex time of year. Family dynamics, financial pressure, grief that resurfaces at the holidays, loneliness that is more acute when the world is performing connection, all of these deserve space on the page alongside the cosier feelings.
 
-The prompts below honour the full range.
+The prompts below honor the full range.
 
 ---
 
@@ -40,7 +40,7 @@ The prompts below honour the full range.
 
 **For processing the year just passed**
 5. *"The most significant thing that happened this year, not necessarily the biggest, but the most meaningful, was..."*
-6. *"Something I started this year that I want to honour, even if it is unfinished, is..."*
+6. *"Something I started this year that I want to honor, even if it is unfinished, is..."*
 7. *"A way I changed this year that I am still coming to terms with is..."*
 8. *"Something I want to grieve about this year before I move into the next one is..."*
 9. *"The kindest thing I did for myself this year was..."*

@@ -26,14 +26,14 @@ The body of research on expressive writing and grief is genuinely encouraging, t
 
 Psychologist James Pennebaker's foundational research on expressive writing found that writing about deeply emotional events, including losses, was associated with improved long-term mood, better immune functioning, and reduced rumination. More recent research has examined grief specifically. Studies have found that structured expressive writing for bereaved individuals can reduce psychological distress, particularly intrusive thoughts and avoidance, and help people begin to make meaning of their loss over time.
 
-Meaning-making is central here. Grief researchers like Robert Neimeyer emphasise that one of the core tasks of mourning is reconstructing a sense of meaning and identity after a loss. Journaling can support this by helping you:
+Meaning-making is central here. Grief researchers like Robert Neimeyer emphasize that one of the core tasks of mourning is reconstructing a sense of meaning and identity after a loss. Journaling can support this by helping you:
 
 - Give your grief language, because unnamed feelings tend to grow larger
 - Notice how your grief is changing, even if it does not feel linear
 - Hold contradictory emotions at once (relief and sadness, love and anger)
 - Begin to reconnect with who you are now, after the loss
 
-At the same time, journaling is not a framework for "getting through" grief on a schedule. There is no timeline, no correct amount of pages. And for acute or complicated grief, especially where there are thoughts of self-harm or an inability to function, professional support, grief counselling or therapy, is important, and the page alone is not enough.
+At the same time, journaling is not a framework for "getting through" grief on a schedule. There is no timeline, no correct amount of pages. And for acute or complicated grief, especially where there are thoughts of self-harm or an inability to function, professional support, grief counseling or therapy, is important, and the page alone is not enough.
 
 ---
 
@@ -62,7 +62,7 @@ Once a day, or once a week, write one sentence that is honest about where you ar
 Write to the person you lost, to the version of yourself before the loss, to the relationship, or to the grief itself. You do not have to send them. The act of addressing something directly can reach places that reflective journaling cannot.
 
 **One memory, in detail**
-Choose one specific memory and describe it as though you are watching it through a window: the room, the light, what was said, what you noticed. Writing memory in detail can honour what was real without requiring you to say anything about your feelings.
+Choose one specific memory and describe it as though you are watching it through a window: the room, the light, what was said, what you noticed. Writing memory in detail can honor what was real without requiring you to say anything about your feelings.
 
 **The things I'm carrying list**
 Write a list of everything you are currently holding: the logistics, the feelings, the unanswered questions, the things people don't know. You are not trying to solve any of it. You are just setting it where you can see it.

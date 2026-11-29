@@ -67,7 +67,7 @@ The quality of that writing matters far more than the quantity. Even a single ho
 
 Caregiver guilt is almost universal and usually unjustified. The thought that taking care of yourself is somehow a betrayal of or distraction from the person you care for has things backward: a depleted caregiver provides different care than one who has even minimal reserves. Your wellbeing is not separate from the quality of care you give. They are continuous.
 
-Writing about the guilt, where it comes from, what it actually says, whether you would extend the same judgement to another caregiver in the same position, is some of the most important journaling you can do in this role.
+Writing about the guilt, where it comes from, what it actually says, whether you would extend the same judgment to another caregiver in the same position, is some of the most important journaling you can do in this role.
 
 ---
 
@@ -78,7 +78,7 @@ Journaling is one tool. Caregiver-specific support groups, respite care services
 In the UK, resources include:
 - **Carers UK** (carersuk.org)
 - **Carers Trust** (carers.org)
-- **Carerline**: 0808 808 7777
+- **Carers UK**: 0808 808 7777
 
 In the US:
 - **Caregiver Action Network** (caregiveraction.org)

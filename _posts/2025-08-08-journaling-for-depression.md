@@ -22,7 +22,7 @@ This guide is. It starts small, stays honest, and asks almost nothing of you.
 
 The short, honest answer: it can, in modest ways, when it is used thoughtfully.
 
-Research on expressive writing, particularly the work of psychologist James Pennebaker, has shown that writing about thoughts and feelings related to difficult experiences can reduce symptoms of depression and improve mood over time. A 2018 meta-analysis in *JMIR Mental Health* found that internet-based self-help interventions that included journaling and expressive writing were associated with significant reductions in depression symptoms compared to control groups.
+Research on expressive writing, particularly the work of psychologist James Pennebaker, has shown that writing about thoughts and feelings related to difficult experiences can reduce symptoms of depression and improve mood over time. In one small 2018 trial, online journaling about positive experiences was linked to fewer depressive symptoms after a month (Smyth and colleagues, *JMIR Mental Health*, 2018), though the study was preliminary and the effects were modest.
 
 Journaling may help by:
 
@@ -74,7 +74,7 @@ If you have a few more minutes, this five-step structure can help you check in w
 Before writing, name one thing you can see, one thing you can hear, and one thing you can feel physically (the weight of the chair, the temperature of the air). You are just anchoring yourself in the present moment for a moment.
 
 **2. Name without judging (two sentences)**
-Start with: *"Right now I feel..."* and write one or two feeling words. Then: *"In my body this feels like..."*, a colour, a texture, a weight, whatever comes.
+Start with: *"Right now I feel..."* and write one or two feeling words. Then: *"In my body this feels like..."*, a color, a texture, a weight, whatever comes.
 
 **3. Acknowledge what has been hard (three to five minutes)**
 Complete the sentence: *"The hardest thing about today/this week was..."* Write without editing. You are not looking for insight; you are just setting it down somewhere outside your head.
@@ -91,7 +91,7 @@ Write: *"I am closing this for now."* That sentence tells your nervous system th
 
 These prompts are designed to be answerable in just a few lines. You do not need to resolve anything.
 
-1. *"If my depression had a texture or colour today, it would be..."*
+1. *"If my depression had a texture or color today, it would be..."*
 2. *"The thought that keeps replaying is... and one response to it, even uncertain, might be..."*
 3. *"Something small that helped me feel even 5% more like myself recently was..."*
 4. *"When I imagine a version of this day that cost me just a little less energy, it would include..."*
@@ -124,7 +124,7 @@ It is also worth raising with a therapist, especially one who uses cognitive beh
 
 ### One Last Thing
 
-Depression often includes a voice that says nothing will help, that this is all pointless, that you are beyond the reach of small, gentle things. That voice is a symptom of depression, not a fact. You don't have to argument with it or disprove it. You just have to write one word, or one sentence, alongside it, and let that be enough for today.
+Depression often includes a voice that says nothing will help, that this is all pointless, that you are beyond the reach of small, gentle things. That voice is a symptom of depression, not a fact. You don't have to argue with it or disprove it. You just have to write one word, or one sentence, alongside it, and let that be enough for today.
 
 If the darkness feels clinical rather than situational, a [therapy journal between sessions]({{ site.baseurl }}/therapy-journal-between-sessions/) can help bridge the gap to professional support. For gentler entry points on hard days, [soft prompts for anxiety and low moods]({{ site.baseurl }}/soft-journal-prompts-for-anxiety/) and the [journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) guide are quiet companions.
 

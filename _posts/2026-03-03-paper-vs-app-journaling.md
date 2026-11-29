@@ -16,7 +16,7 @@ If you are trying to decide between a paper notebook and a journaling app, you a
 
 ## What research and experts say about medium
 
-Writers and mental health professionals note that the benefits of journaling come primarily from reflection and emotional expression, not from the specific medium. Studies on online journaling and positive affect journaling have found that digital entries can reduce distress, anxiety, and depressive symptoms and increase wellbeing and resilience when practiced consistently.
+Writers and mental health professionals note that the benefits of journaling come primarily from reflection and emotional expression, not from the specific medium. Digital entries can reduce distress, anxiety, and depressive symptoms and increase wellbeing and resilience when practiced consistently.
 
 At the same time, handwriting tends to engage more sensory and memory-related regions of the brain and can feel more grounding, embodied, and distraction-free. Digital journaling often wins for accessibility, portability, reminders, and the ease of keeping a streak.
 
@@ -28,7 +28,7 @@ Paper journaling may be especially helpful if you:
 - Find that the slower pace of handwriting helps you process more deeply
 - Want a private object that is not tied to devices or apps
 
-Research notes that handwriting can support memory retention, deeper cognitive processing, and a sense of ritual, because of the physical act of opening a notebook and writing by hand.
+Handwriting can support memory retention, deeper cognitive processing, and a sense of ritual, because of the physical act of opening a notebook and writing by hand.
 
 Paper can also feel safer for some people, because it is not stored on a server or app. Lockable journals or notebooks kept in a specific spot can increase privacy and a sense of containment.
 
@@ -40,7 +40,7 @@ Digital journaling may be especially helpful if you:
 - Prefer journaling on the go across devices
 - Like features such as tags, search, reminders, and mood tracking
 
-Digital tools lower the barrier to entry, which makes it more likely some people will actually journal. Studies of web-based journaling interventions show that typed entries can be just as emotionally expressive and beneficial as handwritten ones when the person is engaged in the process.
+Digital tools lower the barrier to entry, which makes it more likely some people will actually journal. Typed entries can be just as emotionally expressive and beneficial as handwritten ones when the person is engaged in the process.
 
 Digital journaling can also be more accessible for people with pain, mobility issues, or handwriting differences.
 

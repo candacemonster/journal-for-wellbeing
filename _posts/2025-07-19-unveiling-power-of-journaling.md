@@ -66,9 +66,8 @@ That’s five lines. Sometimes four. Sometimes one word plus the date. It still 
 
 ### Why This Works
 
-Research in expressive writing (Dr. James Pennebaker), neuroscience (Dr. Dan Siegel), and habit-building (Dr. BJ Fogg) all support this truth:  
 *Change is usually an accumulation, not a single “aha.”*  
-Small entries done often build new self-connection pathways in the brain, creating a gentle trust that deepens over time.
+Small entries done often can quietly reshape how you relate to yourself, creating a gentle trust that deepens over time.
 
 ---
 

@@ -99,7 +99,7 @@ The "three good things" prompt can feel impossible on very low or very anxious d
 **If you tend toward self-criticism**
 Replace "how could today have been better" with "one small way I was kind to myself today, or could be kind to myself tomorrow." The original prompt risks becoming a nightly criticism session for people whose inner critic is already well-activated.
 
-**If you are sceptical about affirmations**
+**If you are skeptical about affirmations**
 Replace "I am..." with "A value I care about is... and a recent example of when I lived by it was..." This is closer to what the research actually supports.
 
 **If five minutes feels like too much**

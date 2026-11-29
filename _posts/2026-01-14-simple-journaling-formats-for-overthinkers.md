@@ -118,7 +118,7 @@ Keep one page in your journal labeled "Glimmers." Whenever you notice a small mo
 - Quiet moment before anyone woke up
 - Laughed at something small
 
-Glimmers are micro-moments of ease or safety, and tracking them can help overthinkers notice that not everything is bad, even in hard seasons.
+Glimmers, a term from Deb Dana's work on polyvagal theory, are micro-moments of ease or safety, and tracking them can help overthinkers notice that not everything is bad, even in hard seasons.
 
 ---
 

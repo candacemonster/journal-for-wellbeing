@@ -26,7 +26,7 @@ _Example:_ “A warm mug in my palms, tension dissolving for just a breath or tw
 **2. What summer moment felt like a small kind of healing?**  
 Write about a recent sensory memory when you felt mended, restored, or simply okay for a moment.  
 _Example:_ "Scent of tomato vines and sunlight on my arm. The world felt possible again."
-**Did you know:** Research shows reliving positive sensory details can ease stress and support mood shifts.
+**Did you know:** Reliving positive sensory details can ease stress and support mood shifts.
 
 **3. Where am I allowed to soften?**  
 Explore what you can let go of: a tension in your body, a self-imposed rule, or that relentless expectation.  
@@ -65,8 +65,8 @@ If beginning feels stiff, the reminder to start messy lives [here](/start-where-
 
 ### Gentle Invitation
 
-Which prompt called to you today? If you’d like, share your reflections in the comments, or simply carry them quietly into your week. The softest journaling is still real journaling.
+Which prompt called to you today? Simply carry it quietly into your week. The softest journaling is still real journaling.
 
-(If you post or share, tag #journalforwellbeing, or keep them entirely your own.) For more seasonal writing, the [autumn journal prompts]({{ site.baseurl }}/autumn-journal-prompts/) carry the same gentle energy. And if you'd like some grounding to go alongside these, [tiny daily grounding practices]({{ site.baseurl }}/grounding-practices-to-pair-with-journaling/) pair well with slow summer mornings.
+(If you post or share, tag #journalforwellbeing, or keep them entirely your own.) For more seasonal writing, the [autumn journal prompts]({{ site.baseurl }}/autumn-journal-prompts/) carry the same gentle energy. And if you'd like some grounding to go alongside these, [tiny daily grounding practices]({{ site.baseurl }}/daily-grounding-practices/) pair well with slow summer mornings.
 
 

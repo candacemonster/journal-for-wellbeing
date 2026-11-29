@@ -26,7 +26,7 @@ Autumn invites a specific kind of introspection that differs from other seasons.
 
 Many people notice that their emotional landscape shifts in autumn: old feelings resurface, a general quietening sets in, and there is both melancholy and a kind of comfort in the shortening days. Rather than pushing past this or filling it with busyness, the journal can be a place to actually inhabit it.
 
-These prompts honour that texture.
+These prompts honor that texture.
 
 ---
 
@@ -52,7 +52,7 @@ These prompts honour that texture.
 
 **For slowing down**
 13. *"One way I could honestly slow down this autumn, not as a to-do, but as a genuine act of care, is..."*
-14. *"The things I have been wanting that feel autumnal, cosy, quieter, more internal, are..."*
+14. *"The things I have been wanting that feel autumnal, cozy, quieter, more internal, are..."*
 15. *"When I imagine a genuinely restful October or November, it includes..."*
 
 **For what autumn feels like personally**
@@ -76,7 +76,7 @@ Autumn journaling is at its best when it is unhurried. Set a kettle going, sit n
 
 ### If Autumn Is Hard for You
 
-For some people, autumn brings Seasonal Affective Disorder (SAD), a recurrence of depression, or a general heaviness that has nothing to do with cosy aesthetics. If that is your experience, the language in these prompts is meant to be gentle and non-demanding. You are allowed to write "I don't know" in response to anything. You are allowed to use the journal to say "this season is difficult for me" before anything else.
+For some people, autumn brings Seasonal Affective Disorder (SAD), a recurrence of depression, or a general heaviness that has nothing to do with cozy aesthetics. If that is your experience, the language in these prompts is meant to be gentle and non-demanding. You are allowed to write "I don't know" in response to anything. You are allowed to use the journal to say "this season is difficult for me" before anything else.
 
 The [journaling for depression](/journaling-for-depression/) post and the [journaling through fatigue](/journaling-through-fatigue/) post both have low-effort formats for very low-energy days.
 

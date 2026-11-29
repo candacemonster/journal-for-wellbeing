@@ -12,11 +12,11 @@ featured: false
 hidden: false
 ---
 
-Gratitude journaling has some of the strongest research support of any wellbeing practice. Studies by psychologists Martin Seligman, Robert Emmons, and others have consistently found that regular gratitude practice improves mood, sleep quality, and social connection, the effect sizes are often larger than interventions that are far more effortful.
+Gratitude journaling has some of the strongest research support of any wellbeing practice. Studies by psychologists Martin Seligman, Robert Emmons, and others have found that regular gratitude practice can improve mood, sleep quality, and social connection.
 
 But there is a catch: the research also shows that gratitude journaling stops working when it becomes automatic. When you write "my family, my health, my home" on autopilot without genuinely feeling anything, you are going through the motions of a practice without accessing its actual mechanism.
 
-The mechanism is attentional. Gratitude journaling works by training you to notice what is good, not to pretend the bad is not there, but to counterbalance a nervous system that naturally emphasises threat. If your brain stops paying real attention to what you are writing, the attentional training stops happening.
+The mechanism is attentional. Gratitude journaling works by training you to notice what is good, not to pretend the bad is not there, but to counterbalance a nervous system that naturally emphasizes threat. If your brain stops paying real attention to what you are writing, the attentional training stops happening.
 
 These ideas are for bringing the practice back to life.
 
@@ -30,7 +30,7 @@ Compare:
 - Generic: *"I'm grateful for my friends."*
 - Specific: *"I'm grateful that when I texted Sarah saying I was having a bad week, she responded in under a minute and said exactly the right thing."*
 
-The second version recreates the experience rather than merely labelling it. Your brain responds to the memory. That is the difference between going through the motions and actually practicing.
+The second version recreates the experience rather than merely labeling it. Your brain responds to the memory. That is the difference between going through the motions and actually practicing.
 
 One specific thing, really felt, is worth ten generic things rattled off.
 
@@ -42,7 +42,7 @@ One specific thing, really felt, is worth ten generic things rattled off.
 Write a letter to someone who has genuinely helped you, been kind to you, or shaped who you are. Describe specifically what they did and what it meant. Seligman's research on the "gratitude visit", where people write and then read such a letter to its recipient in person, showed some of the strongest wellbeing effects of any single positive psychology exercise. But even unsent, the writing itself carries benefit.
 
 **2. Obstacle gratitude**
-Choose something that has been difficult, painful, or frustrating, and write about what it has given you alongside what it took. This is not silver-lining thinking, it does not require you to be glad something happened. It simply asks you to honestly inventory both sides. Difficult experiences often result in growth, clarity, closer relationships, or redirected paths that genuinely mattered. Acknowledging that does not minimise the hard parts.
+Choose something that has been difficult, painful, or frustrating, and write about what it has given you alongside what it took. This is not silver-lining thinking, it does not require you to be glad something happened. It simply asks you to honestly inventory both sides. Difficult experiences often result in growth, clarity, closer relationships, or redirected paths that genuinely mattered. Acknowledging that does not minimize the hard parts.
 
 **3. The subtraction exercise**
 Choose something good in your life, a relationship, a skill, a place, a daily comfort, and write as if you had never had it. Imagine the alternative path. Then come back to the reality. Research by Timothy Wilson and colleagues found that imagining the absence of good things creates stronger gratitude than simply noting their presence. This is the engine behind *It's a Wonderful Life*, and it works in a journal too.

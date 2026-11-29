@@ -59,7 +59,7 @@ These prompts acknowledge the gap without demanding analysis or justification, a
 
 ### Reframe the Break as Rest
 
-Instead of viewing the break as abandonment or failure, you might try thinking of it as rest or spacing. Your mind and heart took a break from reflection, and that might have been exactly what you needed. You can honour that rest rather than shame yourself for it.
+Instead of viewing the break as abandonment or failure, you might try thinking of it as rest or spacing. Your mind and heart took a break from reflection, and that might have been exactly what you needed. You can honor that rest rather than shame yourself for it.
 
 You might write: "I took some time away from this practice, and I am glad I gave myself that space. I am curious about what it will be like to return."
 
@@ -115,6 +115,6 @@ Writing these sentences can feel awkward at first, but they help interrupt the s
 
 You are not starting from scratch. You still have all the self-awareness and reflection you built before. You are simply picking up the practice again from where you are today, and that is enough.
 
-Each time you return, you are practising the skill of coming back to yourself with gentleness instead of judgment. If the question of how often you should journal still lingers, [do I have to journal every day]({{ site.baseurl }}/do-i-have-to-journal-every-day/) answers it directly. On low-energy return days, [one-sentence journal prompts]({{ site.baseurl }}/one-sentence-journal-prompts-busy-tired-days/) keep the bar very low. And [journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) is a gentle framework to bring to any re-entry.
+Each time you return, you are practicing the skill of coming back to yourself with gentleness instead of judgment. If the question of how often you should journal still lingers, [do I have to journal every day]({{ site.baseurl }}/do-i-have-to-journal-every-day/) answers it directly. On low-energy return days, [one-sentence journal prompts]({{ site.baseurl }}/one-sentence-journal-prompts-busy-tired-days/) keep the bar very low. And [journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) is a gentle framework to bring to any re-entry.
 
 That skill matters more than an unbroken streak.

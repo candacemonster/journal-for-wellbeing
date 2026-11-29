@@ -18,7 +18,7 @@ Emotional regulation is not about forcing yourself to feel better. It is about n
 
 ### Why journaling can support emotional regulation
 
-Journaling can help you slow down your thoughts, recognize patterns in your feelings, and practice more balanced ways of thinking. Research has linked reflective writing with better emotional awareness, reduced distress, and improvements in mindfulness, which all support the ability to regulate emotions over time. Instead of pushing you toward quick positivity, good prompts invite you to name what is true, consider what you need, and explore small next steps that match your capacity.
+Journaling can help you slow down your thoughts, recognize patterns in your feelings, and practice more balanced ways of thinking. Reflective writing is linked with better emotional awareness, reduced distress, and improvements in mindfulness, which all support the ability to regulate emotions over time. Instead of pushing you toward quick positivity, good prompts invite you to name what is true, consider what you need, and explore small next steps that match your capacity.
 
 ---
 

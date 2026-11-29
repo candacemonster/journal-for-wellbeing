@@ -13,7 +13,7 @@ hidden: false
 ---
 
 **Journaling isn’t a miracle cure. But it’s one of the most accessible, low-cost practices supported by decades of research, especially in the “expressive writing” tradition (brief, honest writing over a few days).**
-*Want to put the research into practice? [A few lines a day](/a-few-lines-a-day/) and [The Journaling Ritual](/journaling-ritual/) offer a gentle, low-pressure starting point.*
+*Want to put the research into practice? [A few lines a day]({{ site.baseurl }}/a-few-lines-a-day/) and [The Journaling Ritual]({{ site.baseurl }}/journaling-ritual/) offer a gentle, low-pressure starting point.*
 ---
 
 ### What the Science Really Shows
@@ -24,7 +24,7 @@ Early studies (Pennebaker & Beall, 1986) asked participants to write 15–20 min
 *How it works:* Writing helps organize and process experiences, moving them from raw emotion into manageable language. This is especially helpful for [journaling through anxiety]({{ site.baseurl }}/journaling-for-anxiety/) or [depression]({{ site.baseurl }}/journaling-for-depression/), where feelings often resist easy naming.
 
 #### 2. Immune Function & Physical Health
-Follow-up research (Pennebaker, Kiecolt-Glaser & Glaser, 1997) found small but measurable benefits: fewer health visits and slightly better immune response, especially after writing about trauma or challenge.  
+Follow-up research (Pennebaker, Kiecolt-Glaser & Glaser, 1988) found small but measurable benefits: fewer health visits and slightly better immune response, especially after writing about trauma or challenge.  
 *Note:* These effects are modest. Journaling supports and does not replace medical or therapeutic care.
 
 #### 3. Cognitive Clarity & Goal Framing
@@ -71,9 +71,9 @@ Offer one responding line:
 
 ### If You Want to Go Deeper
 
-- [How I Begin My Journaling Ritual](/journaling-ritual/)
-- [Start Where You Are](/start-where-you-are/)
-- [A Few Lines That Change Everything](/a-few-lines-a-day/)
+- [How I Begin My Journaling Ritual]({{ site.baseurl }}/journaling-ritual/)
+- [Start Where You Are]({{ site.baseurl }}/start-where-you-are/)
+- [A Few Lines That Change Everything]({{ site.baseurl }}/a-few-lines-a-day/)
 
 _You can also explore expressive writing online (search for Pennebaker’s protocols) or look up books like “Opening Up by Writing It Down.”_
 
@@ -83,9 +83,9 @@ _You can also explore expressive writing online (search for Pennebaker’s proto
 
 - Pennebaker, James W., & Beall, S.K. (1986). “Confronting a Traumatic Event: Toward an Understanding of Inhibition and Disease.” *Journal of Personality and Social Psychology*, 52(4).[PDF](https://www.researchgate.net/profile/James-Pennebaker/publication/19415586_Confronting_a_Traumatic_Event_Toward_an_Understanding_of_Inhibition_and_Disease/links/571e3c1708aed056fa226991/Confronting-a-Traumatic-Event-Toward-an-Understanding-of-Inhibition-and-Disease.pdf)
 
-- Pennebaker, James W., Kiecolt-Glaser, J.K., & Glaser, R. (1997). “Disclosure of Traumas and Immune Function: Health Implications for Psychotherapy.” *Psychological Bulletin*, 121(3). [View](https://psycnet.apa.org/record/1988-27259-001)
+- Pennebaker, James W., Kiecolt-Glaser, J.K., & Glaser, R. (1988). “Disclosure of Traumas and Immune Function: Health Implications for Psychotherapy.” *Journal of Consulting and Clinical Psychology*, 56(2), 239-245. [View](https://psycnet.apa.org/record/1988-27259-001)
 
-- King, L.A. (2001). “The Health Benefits of Writing about Life Goals.” *Journal of Personality and Social Psychology*, 80(5). [ResearchGate](https://www.researchgate.net/publication/247895325_The_Health_Benefits_of_Writing_about_Life_Goals)
+- King, L.A. (2001). “The Health Benefits of Writing about Life Goals.” *Personality and Social Psychology Bulletin*, 27(7), 798-807. [ResearchGate](https://www.researchgate.net/publication/247895325_The_Health_Benefits_of_Writing_about_Life_Goals)
 
 ---
 

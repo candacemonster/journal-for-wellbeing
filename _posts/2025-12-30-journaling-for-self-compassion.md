@@ -32,7 +32,7 @@ Self-compassion involves three interconnected components:
 - **Common humanity:** Recognizing that struggle, failure, and imperfection are shared human experiences, not signs that you are uniquely broken.
 - **Mindfulness:** Noticing your feelings and thoughts without over-identifying with them or suppressing them.
 
-You can use journaling to practise all three.
+You can use journaling to practice all three.
 
 ---
 
@@ -52,7 +52,7 @@ Write a short letter to yourself as if you are writing to someone you care about
 
 For example: *"Dear Sarah, I know you are feeling exhausted and overwhelmed right now. You are trying so hard, and it makes sense that you feel stretched too thin. You deserve rest and gentleness, even if everything is not finished. I am here with you."*
 
-This format helps you step outside your usual self-talk and practise speaking to yourself with warmth.
+This format helps you step outside your usual self-talk and practice speaking to yourself with warmth.
 
 ---
 
@@ -66,7 +66,7 @@ For example:
 
 *Kinder truth:* "I am human, and humans need support. Asking for help is not weakness, it is wisdom. I am doing the best I can with what I have right now."
 
-This practise helps you notice and gently challenge the inner critic.
+This practice helps you notice and gently challenge the inner critic.
 
 ---
 
@@ -76,7 +76,7 @@ Write about a struggle you are facing, and then add this sentence: *"Suffering l
 
 For example: *"I am struggling with anxiety and it is making everything feel harder. Suffering like this is part of being human. I am not alone in feeling this way."*
 
-This prompt helps you practise common humanity, the recognition that your pain does not make you uniquely broken or isolated.
+This prompt helps you practice common humanity, the recognition that your pain does not make you uniquely broken or isolated.
 
 ---
 
@@ -88,7 +88,7 @@ Then write: "One way I can offer this to myself, even a little, is…"
 
 For example: *"Right now, what I need most is permission to rest without guilt. One way I can offer this to myself is by going to bed early tonight and reminding myself that rest is not laziness."*
 
-This practise helps you identify needs and respond to them with care.
+This practice helps you identify needs and respond to them with care.
 
 ---
 
@@ -118,7 +118,7 @@ Reflect on early messages or experiences that taught you to be harsh with yourse
 
 Then write a few sentences about how you might gently challenge or release that old belief now.
 
-This practise helps you see that self-criticism is often learned, not inherent, and it opens space to choose something different.
+This practice helps you see that self-criticism is often learned, not inherent, and it opens space to choose something different.
 
 ---
 
@@ -126,7 +126,7 @@ This practise helps you see that self-criticism is often learned, not inherent, 
 
 Write about one small thing you did today to care for yourself, even if it felt tiny or insufficient. This might be drinking water, resting for 10 minutes, saying no to something, or asking for help. Then write: "This was an act of self-compassion, and it mattered."
 
-This practise helps you recognize and validate your own efforts to care for yourself, which many people overlook or dismiss.
+This practice helps you recognize and validate your own efforts to care for yourself, which many people overlook or dismiss.
 
 ---
 
@@ -136,13 +136,13 @@ Traditional loving-kindness meditation uses phrases like "May I be safe, may I b
 
 For example: *"May I be safe. For me, safety right now would mean setting a boundary with someone who drains me and trusting that I will be okay."*
 
-This practise blends self-compassion with concrete reflection on what you need.
+This practice blends self-compassion with concrete reflection on what you need.
 
 ---
 
 ### Why Self-Compassion Journaling Works
 
-Writing with self-compassion interrupts the automatic patterns of self-criticism and shame. It gives you a chance to practise a kinder inner voice, and over time, that voice can become more accessible even when you are not writing. You are training your brain to respond to struggle with care instead of judgment, and that shift can change how you move through hard seasons.
+Writing with self-compassion interrupts the automatic patterns of self-criticism and shame. It gives you a chance to practice a kinder inner voice, and over time, that voice can become more accessible even when you are not writing. You are training your brain to respond to struggle with care instead of judgment, and that shift can change how you move through hard seasons.
 
 If you are working through past pain, [journaling for healing trauma]({{ site.baseurl }}/journaling-for-healing-trauma/) is a natural companion to this practice. For the anxious mind, [journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/) pairs well with self-compassion work. And if shame about gaps in your practice is part of what brings you here, [returning to journaling without shame]({{ site.baseurl }}/return-to-journal-without-shame/) addresses exactly that.
 

@@ -18,7 +18,7 @@ When you live with chronic illness, you don’t always get clean slates or full 
 
 ### Why Gratitude Works (and When It Doesn’t)
 
-Research (see Dr. Robert Emmons, Dr. Brené Brown) shows that authentic gratitude practice, even if it’s small, can regulate mood and foster well-being. But “toxic positivity” (faking it when you feel low) is counterproductive.  
+Research (see Dr. Robert Emmons) shows that authentic gratitude practice, even if it’s small, can regulate mood and foster well-being. But “toxic positivity” (faking it when you feel low) is counterproductive.  
 This is *real* gratitude: it honors the full spectrum, hard and soft, struggle and hope.
 
 ---
@@ -67,7 +67,7 @@ This gently rewires the binary “good or bad” reflex. Both/and builds emotion
 2. One feeling word (guess if needed)
 3. One honest line: “Today I…”
 4. One gratitude or grounded noticing: “Still, I noticed…”
-5. Optional: a small glimmer (cool air, dog sigh, a text ping)
+5. Optional: a small glimmer, a micro-moment of ease (Deb Dana's term), such as cool air, a dog sigh, or a text ping
 
 That counts. This practice doesn't demand pages, just consistency.
 
@@ -97,11 +97,11 @@ That’s a bridge. Gratitude can wait. Presence always comes first.
 
 ### Related Notes (for Gentle Deepening)
 
-- Begin messy if you’re stuck: [Start Where You Are](/start-where-you-are/)
-- Keep it small: [A Few Lines a Day](/a-few-lines-a-day/)
-- Build a soft routine: [The Journaling Ritual](/journaling-ritual/)
-- Writing when tired: [Journaling Through Fatigue](/journaling-through-fatigue/)
-- Science-based perspective: [The Science of Journaling](/journaling-science-benefits/)
+- Begin messy if you’re stuck: [Start Where You Are]({{ site.baseurl }}/start-where-you-are/)
+- Keep it small: [A Few Lines a Day]({{ site.baseurl }}/a-few-lines-a-day/)
+- Build a soft routine: [The Journaling Ritual]({{ site.baseurl }}/journaling-ritual/)
+- Writing when tired: [Journaling Through Fatigue]({{ site.baseurl }}/journaling-through-fatigue/)
+- Science-based perspective: [The Science of Journaling]({{ site.baseurl }}/journaling-science-benefits/)
 
 ---
 

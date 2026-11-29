@@ -6,7 +6,7 @@ categories: [journal, mental-health, wellbeing]
 tags: [teenagers, teens, young-people, mental-health, journaling, anxiety, identity, prompts]
 image: assets/images/journaling-for-teenagers.svg
 description: "Journaling is genuinely useful for teens navigating identity, friendships, and academic pressure. Written for teens, with a note for parents on how to help."
-excerpt: "The teenage years are emotionally enormous. Journaling can give young people a private space to process what they're feeling, figure out who they are, and practise articulating emotions they've never had words for before."
+excerpt: "The teenage years are emotionally enormous. Journaling can give young people a private space to process what they're feeling, figure out who they are, and practice articulating emotions they've never had words for before."
 date: 2026-03-13 08:40:50 +0000
 featured: false
 hidden: false
@@ -24,7 +24,7 @@ Journaling is one way to take your own inner life seriously. You do not need to 
 
 Adolescence is when the brain's prefrontal cortex, the part responsible for emotional regulation, long-term thinking, and impulse control, is still developing. This is not a flaw; it is why teenagers experience emotions as more intense and immediate than adults tend to. The feelings are not exaggerated. They are genuinely big.
 
-Writing is one of the few tools that engages the prefrontal cortex directly. When you put a difficult feeling into words, you shift the processing from pure emotional reaction toward something slightly more reflective. You don't feel the emotion less, but you can often understand it better and respond to it more on your own terms.
+Writing gives the thinking, reflective part of your brain something steady to do. When you put a difficult feeling into words, you shift the processing from pure emotional reaction toward something slightly more reflective. You don't feel the emotion less, but you can often understand it better and respond to it more on your own terms.
 
 Research with adolescents has found that expressive journaling can reduce anxiety, improve self-esteem, and help young people process social stress more effectively. It is also one of the few mental health tools that does not require talking to anyone, remembering to take something, or spending money.
 
@@ -36,7 +36,7 @@ Your journal is private. Full stop.
 
 If you are worried about someone reading it, a parent, sibling, or flatmate, that is a legitimate concern. Some options: a notebook with a lock, a journal app with a password (Day One, Diarium, and Rosarium all have password protection), a notes app where the file title looks boring, or keeping it somewhere genuinely private.
 
-If you are a parent or carer reading this: please do not read your teenager's journal. A private journal is only useful if it is actually private. The whole point is that it is a space without audience, without judgement, and without consequences. Reading it, even with benevolent intentions, destroys that entirely, and is likely to damage trust rather than protect your young person. The note for parents at the end of this post addresses what to do if you have genuine concerns about safety.
+If you are a parent or carer reading this: please do not read your teenager's journal. A private journal is only useful if it is actually private. The whole point is that it is a space without audience, without judgment, and without consequences. Reading it, even with benevolent intentions, destroys that entirely, and is likely to damage trust rather than protect your young person. The note for parents at the end of this post addresses what to do if you have genuine concerns about safety.
 
 ---
 

@@ -53,7 +53,7 @@ A guided journal may support you more if:
 - You are working on a specific goal, like anxiety management or gratitude
 - You want prompts that are designed to deepen reflection and emotional insight
 
-Research and therapist commentary suggest that structured journaling with prompts can enhance self-reflection and cognitive restructuring, which are linked with improved emotional regulation and reduced anxiety.
+Structured journaling with prompts can support self-reflection and help you reframe thoughts, which many people find steadies their emotions and eases anxiety.
 
 Guided journals for mental health often include:
 

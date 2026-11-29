@@ -14,7 +14,7 @@ hidden: false
 
 The research on expressive writing does not show different effects for men. Pennebaker's original studies included male participants. Studies on journaling and health outcomes, mood, and processing of difficult experiences consistently find benefits across genders.
 
-And yet journaling remains significantly more common among women. A 2020 survey in the UK found that women were nearly twice as likely to keep a journal as men. This is not evidence that journaling is more beneficial for women. It is evidence that the barriers to starting are higher for men, and that those barriers are worth dismantling.
+And yet journaling remains significantly more common among women. In a 2023 YouGov survey in Great Britain, 23% of women said they keep a journal, compared with 12% of men. This is not evidence that journaling is more beneficial for women. It is evidence that the barriers to starting are higher for men, and that those barriers are worth dismantling.
 
 ---
 
@@ -54,7 +54,7 @@ This takes less than five minutes and creates the same pattern-recognition benef
 
 ### On Emotional Language
 
-If identifying emotions feels difficult, start with physical sensation rather than emotional vocabulary. *"Tight in the chest"*, *"jaw clenched"*, *"heavy"*, *"can't sit still"* are all perfectly valid starting points. Physical descriptions of internal states are often more accurate for people who have not practised emotional labelling, and they serve the same function.
+If identifying emotions feels difficult, start with physical sensation rather than emotional vocabulary. *"Tight in the chest"*, *"jaw clenched"*, *"heavy"*, *"can't sit still"* are all perfectly valid starting points. Physical descriptions of internal states are often more accurate for people who have not practised emotional labeling, and they serve the same function.
 
 The emotional vocabulary develops over time through the practice itself. You do not need it before you begin.
 
@@ -83,4 +83,4 @@ If working through self-criticism is part of what brings you here, [journaling f
 
 Men die by suicide at significantly higher rates than women across most Western countries. Many of those deaths are preceded by a period of emotional withdrawal and not asking for support. Journaling is not a substitute for professional support when it is needed, but it is one of many tools that can help men build the emotional literacy and self-awareness that makes seeking help less foreign when they need it.
 
-If you are struggling with your mental health, the [journaling for anxiety](/journaling-for-anxiety/), [journaling for depression](/journaling-for-depression/), and [therapy journal between sessions](/therapy-journal-between-sessions/) posts may be useful starting points. And speaking to a GP or therapist is always valid, however unfamiliar it feels.
+If you are struggling with your mental health, the [journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/), [journaling for depression]({{ site.baseurl }}/journaling-for-depression/), and [therapy journal between sessions]({{ site.baseurl }}/therapy-journal-between-sessions/) posts may be useful starting points. And speaking to a GP or therapist is always valid, however unfamiliar it feels.

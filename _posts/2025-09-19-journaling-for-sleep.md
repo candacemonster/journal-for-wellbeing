@@ -26,7 +26,7 @@ One group spent five minutes writing a to-do list: specific tasks they needed to
 
 The to-do list writers fell asleep significantly faster, about nine minutes faster on average. The more specific and detailed the to-do list, the greater the effect.
 
-The researchers theorised that the to-do list works because it performs a kind of cognitive offloading. Your brain worries about unfinished tasks in part because it is afraid of forgetting them. Writing them down, in concrete terms, signals to the brain that they have been registered and stored, releasing the vigilance that keeps you awake.
+The researchers theorized that the to-do list works because it performs a kind of cognitive offloading. Your brain worries about unfinished tasks in part because it is afraid of forgetting them. Writing them down, in concrete terms, signals to the brain that they have been registered and stored, releasing the vigilance that keeps you awake.
 
 This is not the only way journaling can support sleep. But it is a remarkably practical, evidence-supported one.
 
@@ -77,7 +77,7 @@ Write one sentence that explicitly closes the session: *"I have written what nee
 
 ### The Gratitude Option
 
-If you want to add a gratitude element to your sleep journal, the research suggests it works best when it is specific and genuine. One study published in *Applied Psychology: Health and Well-Being* found that writing about things you were grateful for at bedtime was associated with faster sleep onset and better sleep quality.
+If you want to add a gratitude element to your sleep journal, the research suggests it works best when it is specific and genuine. A study of trait gratitude found that people who were generally more grateful reported better sleep, and that calmer thoughts before bed helped explain the link (Wood, Joseph, Lloyd, and Atkins, *Journal of Psychosomatic Research*, 2009). It was a one-time survey, not a bedtime writing experiment, so it shows a connection, not proof that writing a gratitude list before bed will help you fall asleep faster.
 
 Specific is better than general. *"I was grateful the conversation with my mother was lighter than usual"* outperforms *"I am grateful for my family."* Two or three genuine, specific things are more useful than a long list.
 

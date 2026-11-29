@@ -24,7 +24,7 @@ A ritual is a small, repeatable sequence of actions that signals to your mind an
 
 ### Step 1: Choose a Consistent Time and Place
 
-Decide when and where you will journal, and try to keep it the same most days. This might be your kitchen table in the morning with coffee, your bed at night with soft light, or a cosy chair on Sunday afternoons. The familiarity of the setting becomes part of the ritual, and your nervous system begins to associate that space with reflection and care.
+Decide when and where you will journal, and try to keep it the same most days. This might be your kitchen table in the morning with coffee, your bed at night with soft light, or a cozy chair on Sunday afternoons. The familiarity of the setting becomes part of the ritual, and your nervous system begins to associate that space with reflection and care.
 
 You do not need a perfect setup, just a place that feels a bit quieter or more private than the rest of your day.
 

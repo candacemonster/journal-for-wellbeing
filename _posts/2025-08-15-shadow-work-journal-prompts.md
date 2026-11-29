@@ -6,7 +6,7 @@ categories: [journal, prompts]
 tags: [shadow-work, self-compassion, inner-child, journaling, self-discovery, emotional-healing, mental-health]
 image: assets/images/shadow-work-journal-prompts.svg
 description: "Shadow work journaling explores unconscious patterns and disowned parts of yourself. A beginner's guide with 30 gentle prompts to start safely."
-excerpt: "Shadow work prompts invite you to meet the parts of yourself you've hidden, minimised, or rejected. A grounded beginner's guide with 30 gentle prompts and the safety practices that matter before you start."
+excerpt: "Shadow work prompts invite you to meet the parts of yourself you've hidden, minimized, or rejected. A grounded beginner's guide with 30 gentle prompts and the safety practices that matter before you start."
 date: 2025-08-15 08:25:05 +0000
 featured: false
 hidden: false
@@ -43,7 +43,7 @@ The prompts in this post are intentionally calibrated to be gentle entry points,
 Over time, gentle shadow work journaling can help you:
 
 - Recognise where your reactions are disproportionate to a situation, which often points to an older wound
-- Find the needs underneath your difficult behaviours (anger often hides hurt; avoidance often hides fear)
+- Find the needs underneath your difficult behaviors (anger often hides hurt; avoidance often hides fear)
 - Begin to listen to the inner critic with curiosity rather than compliance or self-loathing
 - Reclaim parts of yourself you learned to suppress (sensitivity, ambition, playfulness, anger, need for rest)
 - Understand patterns in relationships by seeing what you project onto other people
@@ -69,7 +69,7 @@ These prompts are grouped loosely by theme. You do not need to answer them in or
 #### Your Inner Critic
 
 1. *When I make a mistake, the first voice I hear in my head says... Where have I heard that voice before?*
-2. *The thing I most often criticise myself for is... and if I imagine saying that to a child, I notice...*
+2. *The thing I most often criticize myself for is... and if I imagine saying that to a child, I notice...*
 3. *The standard I hold myself to that I would never impose on a friend is...*
 4. *When I am harshest with myself, I am usually also feeling...*
 5. *The fear underneath my self-criticism seems to be...*
@@ -86,7 +86,7 @@ These prompts are grouped loosely by theme. You do not need to answer them in or
 
 11. *A situation that has repeated itself in my life in different forms is... and the common thread seems to be...*
 12. *Someone or something that triggers a disproportionately strong reaction in me is... and what that reaction might be protecting is...*
-13. *A way I behave in conflict that I am not proud of is... and underneath that behaviour, I think I am trying to...*
+13. *A way I behave in conflict that I am not proud of is... and underneath that behavior, I think I am trying to...*
 14. *The way I tend to act when I feel unsafe or unheard is...*
 15. *A relationship pattern I keep finding myself in is... and my consistent role in it tends to be...*
 
@@ -95,7 +95,7 @@ These prompts are grouped loosely by theme. You do not need to answer them in or
 16. *A message I received as a child about strong feelings was... and I still hear that message when...*
 17. *Something I needed as a child that I rarely received was...*
 18. *A part of me that was praised as a child but that I find exhausting to maintain as an adult is...*
-19. *A part of me that was criticised or shamed as a child that I am only now beginning to understand is...*
+19. *A part of me that was criticized or shamed as a child that I am only now beginning to understand is...*
 20. *If I could tell my younger self one thing they needed to hear, it would be...*
 
 #### Your Disowned Qualities
@@ -103,7 +103,7 @@ These prompts are grouped loosely by theme. You do not need to answer them in or
 21. *A quality I genuinely admire in other people but rarely claim for myself is... and the story I tell about why I don't have it is...*
 22. *A quality in others that irritates me most might also be pointing to... in myself.*
 23. *Something I used to do or be that I have slowly abandoned is... and when I imagine reclaiming a small version of it, I feel...*
-24. *A desire I have labelled as selfish or wrong is...*
+24. *A desire I have labeled as selfish or wrong is...*
 25. *Something I envy in someone else's life that might tell me something I actually want is...*
 
 #### Integration

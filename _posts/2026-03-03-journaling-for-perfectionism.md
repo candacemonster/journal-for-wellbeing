@@ -12,7 +12,7 @@ featured: false
 hidden: false
 ---
 
-Here is the first thing to know about perfectionism: it is not really about standards. It is about fear. Fear of judgement, fear of failure, fear of being seen as inadequate, fear, for many people, of being fundamentally unlovable unless you are also exceptional.
+Here is the first thing to know about perfectionism: it is not really about standards. It is about fear. Fear of judgment, fear of failure, fear of being seen as inadequate, fear, for many people, of being fundamentally unlovable unless you are also exceptional.
 
 Perfectionism is anxiety wearing a productivity costume, and it creates a particular relationship with writing: the blank page is dangerous, because what you put down can be judged. The journal is not exempt from this. Many perfectionists avoid journaling entirely because they cannot bear the thought of writing something that is wrong, or messy, or not the right reflection of their inner life.
 
@@ -22,7 +22,7 @@ If that describes you, this post is specifically for you, and the fact that you 
 
 ### What Perfectionism Is Actually Protecting
 
-Perfectionism typically serves a function. Usually it developed as a way to stay safe: if I am flawless, I cannot be criticised. If I never fail, I never have to feel the shame of failure. If I always exceed expectations, people will not leave.
+Perfectionism typically serves a function. Usually it developed as a way to stay safe: if I am flawless, I cannot be criticized. If I never fail, I never have to feel the shame of failure. If I always exceed expectations, people will not leave.
 
 Understanding what your perfectionism is protecting you from does not make it disappear, but it does shift your relationship to it. Rather than fighting the inner critic, you can become curious about it: *"What are you afraid would happen if I let this be imperfect?"*
 
@@ -32,11 +32,11 @@ The journal is a useful place for that conversation.
 
 ### Writing Imperfectly, On Purpose
 
-The most direct way to use journaling for perfectionism is to practise writing without revision. Not just no editing, but active surrender: messy handwriting, incomplete sentences, half-formed thoughts, the word you used when you couldn't find the right one.
+The most direct way to use journaling for perfectionism is to practice writing without revision. Not just no editing, but active surrender: messy handwriting, incomplete sentences, half-formed thoughts, the word you used when you couldn't find the right one.
 
 This is not a trick to make you comfortable with imperfection through exposure, although that does happen. It is about giving yourself evidence that the world does not end when something you created is not polished. You wrote something imperfect, and you are still here.
 
-There is no method more useful for perfectionism journalism than simply doing it badly, consistently.
+There is no method more useful for perfectionist journaling than simply doing it badly, consistently.
 
 ---
 
@@ -68,7 +68,7 @@ There is no method more useful for perfectionism journalism than simply doing it
 
 It is worth being honest: perfectionist journaling often morphs into journaling that is performing depth, performing self-awareness, performing the right kind of reflection. If you notice yourself re-reading entries to check if they are insightful enough, you may be doing this.
 
-The corrective is not judgement (the inner critic loves that). It is gentle redirection: *"Okay, I'm trying to perform again. What do I actually want to say?"*
+The corrective is not judgment (the inner critic loves that). It is gentle redirection: *"Okay, I'm trying to perform again. What do I actually want to say?"*
 
 Sometimes the most honest entry is: *"I sat down to journal and immediately started worrying whether I was journaling correctly. That is today's entry."*
 
@@ -83,5 +83,3 @@ Researcher Brené Brown's work draws a clear distinction between guilt (I did so
 Journaling can help surface where shame is running the show rather than genuine standards. When you notice the inner critic moving from "that wasn't good enough" into "you are not good enough," the page is a place to pause and ask who taught you that equation, and whether it is actually true.
 
 If perfectionism overlaps with anxiety, [journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/) addresses that connection directly. [Journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) builds the internal scaffolding that perfectionism tends to knock down. And if you work with a therapist, [keeping a therapy journal between sessions]({{ site.baseurl }}/therapy-journal-between-sessions/) can help hold what surfaces in this kind of work.
-
-Most of the time, it is not.

@@ -12,7 +12,7 @@ featured: false
 hidden: false
 ---
 
-Living with chronic illness or persistent fatigue means starting each day already in a deficit. Even neutral tasks feel elevation-grade. Identity can blur. Voice can feel distant.
+Living with chronic illness or persistent fatigue means starting each day already in a deficit. Even neutral tasks can feel like an uphill climb. Identity can blur. Voice can feel distant.
 
 Journaling does *not* have to become another performance metric. Instead, think of it as a soft tether: a tiny act of self-connection that says, *I’m still here inside this body.*
 
@@ -27,7 +27,7 @@ Micro writing can:
 - Surface patterns (pain spikes, mood dips, post-exertion crash timing)
 - Reinforce continuity of self: *my story persists, even when slowed*
 
-Research supports small “acts of narrative” where even one word or line can provide emotional regulation, validation, and a thread of meaning (see Dr. James Pennebaker, Dr. Judith Herman).
+Even one word or line can provide a small sense of regulation, validation, and a thread of meaning.
 
 ---
 

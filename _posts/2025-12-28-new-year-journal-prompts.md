@@ -14,7 +14,7 @@ hidden: false
 
 There is something both beautiful and uncomfortable about the turn of the year. The calendar insists on a clean break, out with the old, in with the new, but your life does not cooperate. You bring yourself across the threshold unchanged, carrying the same relationships, the same unfinished grief, the same habits you meant to revise in January of last year.
 
-The pressure to arrive at the new year with a clear list of resolutions, to be more disciplined, to lose the weight, to finally sort out your finances, is culturally loud and largely unhelpful. Research suggests that most resolutions fail within weeks, in part because they are driven by dissatisfaction rather than genuine understanding of what we actually want and need.
+The pressure to arrive at the new year with a clear list of resolutions, to be more disciplined, to lose the weight, to finally sort out your finances, is culturally loud and largely unhelpful. Many resolutions fade within weeks, in part because they are driven by dissatisfaction rather than genuine understanding of what we actually want and need.
 
 These prompts take a different approach. They are for closing the year with honesty, acknowledging what happened (not just what you wished had happened), and crossing into the new year with intention rather than urgency.
 
@@ -36,7 +36,7 @@ Consider spreading this over a few evenings in the quiet between December and Ja
 3. *"A way I changed this year that I did not expect is..."*
 4. *"Something I kept waiting for that did not arrive this year is... and how I am sitting with that now is..."*
 5. *"A moment from this year that I want to remember, not because it was big but because it was real, is..."*
-6. *"Something I am proud of from this year that I have minimised or not given myself credit for is..."*
+6. *"Something I am proud of from this year that I have minimized or not given myself credit for is..."*
 7. *"The version of myself that moved through this year deserved... and what I would say to them now is..."*
 
 ---
@@ -72,7 +72,7 @@ Consider spreading this over a few evenings in the quiet between December and Ja
 
 There is real value in wanting to change. The desire to be different, to be more present, more honest, more rested, more alive to your own experience, is not shallow or misguided. It is the same impulse that brings people to journaling at all.
 
-The difficulty with traditional resolutions is that they tend to be shame-driven (I must fix what is wrong with me) rather than values-driven (I want to move toward what matters). Research by psychologists including Timothy Pychyl suggests that sustainable change comes from intrinsic motivation rather than external pressure, from wanting something because it aligns with who you actually are, not because the calendar says you should.
+The difficulty with traditional resolutions is that they tend to be shame-driven (I must fix what is wrong with me) rather than values-driven (I want to move toward what matters). Psychologists Edward Deci and Richard Ryan, whose self-determination theory is about intrinsic motivation, found that change lasts longer when it comes from within rather than from outside pressure, from wanting something because it aligns with who you actually are, not because the calendar says you should.
 
 The prompts above are designed to surface your own genuine values and longings. What you find there is a more reliable compass than anything a list of trending goals can offer you.
 

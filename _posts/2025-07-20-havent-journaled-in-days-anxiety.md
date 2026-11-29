@@ -27,7 +27,7 @@ Coming back after a gap can feel harder than starting the first time. The mind m
 No recap needed. Your nervous system doesn’t want a forensic report; it needs an anchor in the present. (Exposure therapy basics: approach in *small, doable* ways reduces avoidance loops.)
 
 **2. Regulate first, then write (or not).**  
-Stabilize with a predictable cue: elongated exhale (4 in / 6+ out), feel both feet on the floor, name one color in the room. (Polyvagal theory: safety cues help downshift the nervous system.) Repeat twice, then decide if writing feels possible.
+Stabilize with a predictable cue: elongated exhale (4 in / 6+ out), feel both feet on the floor, name one color in the room. (Some therapists describe this in terms of polyvagal theory, which suggests safety cues can help calm the nervous system, though the theory itself is debated.) Repeat twice, then decide if writing feels possible.
 
 **3. One-square entry.**  
 Make the target tiny:
@@ -38,7 +38,6 @@ mind: busy, catastrophic
 one need: margin
 one kindness: water before inbox
 
-text
 
 Close. That’s it. (Behavioral momentum beats grand perfection.)
 

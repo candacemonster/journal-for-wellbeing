@@ -20,7 +20,7 @@ If you care about your mental health, you might wonder how much journaling is ac
 
 Early expressive writing studies often asked people to write for about 15 to 20 minutes on several consecutive days, and many participants reported improvements in mood and physical health. More recent reviews suggest that journaling for 15 to 20 minutes, around 3 to 4 times per week, is a solid target for mental health benefits without overwhelming most people. At the same time, shorter and more flexible approaches, like 5 to 10 minutes or even a couple of minutes a day, can still help when they are done consistently over several weeks.
 
-In a web-based study of positive affect journaling, adults with elevated anxiety symptoms wrote for about 15 minutes, three days per week, over 12 weeks, and experienced reductions in distress and improvements in well-being and resilience compared with usual care. Other work suggests that journaling practices that last more than 30 days may be more effective for depression symptoms than shorter interventions, which hints that it is the "kept going" part, not just the length of any single entry, that matters.
+In a web-based study of positive affect journaling, adults with elevated anxiety symptoms wrote for about 15 minutes, three days per week, over 12 weeks, and experienced reductions in distress and improvements in well-being and resilience compared with usual care. Journaling kept up over weeks tends to show stronger effects than a single session or two, which hints that it is the "kept going" part, not just the length of any single entry, that matters.
 
 ---
 

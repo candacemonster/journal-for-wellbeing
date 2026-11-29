@@ -14,13 +14,13 @@ hidden: false
 
 Chronic pain is exhausting in ways that go far beyond the body. It is exhausting to explain yourself, to manage other people's responses, to grieve the version of your life you had before, and to navigate a medical system that often reduces your experience to a number on a scale from one to ten.
 
-The journal cannot fix any of that. But it can be a space where the full complexity of your experience is allowed, not just the pain score, but the fear, the frustration, the dark humour, the grief, and the quiet moments of adaptation that deserve to be acknowledged.
+The journal cannot fix any of that. But it can be a space where the full complexity of your experience is allowed, not just the pain score, but the fear, the frustration, the dark humor, the grief, and the quiet moments of adaptation that deserve to be acknowledged.
 
 ---
 
 ### What the Research Suggests
 
-Studies on expressive writing and chronic illness have found that writing about pain and illness-related experience can reduce psychological distress over time, improve mood, and, in some studies, support physical markers of health including reduced symptom frequency. Researcher Afton Hassett at the University of Michigan has explored journaling as a low-risk, low-cost tool for people with fibromyalgia and other chronic pain conditions.
+Writing about pain and illness-related experience can reduce psychological distress over time, improve mood, and in some cases ease symptoms. Researcher Afton Hassett at the University of Michigan has explored journaling as a low-risk, low-cost tool for people with fibromyalgia and other chronic pain conditions.
 
 The key is that writing *about* pain with distance and curiosity tends to work better than writing *in* active pain with pure emotional flooding. The goal is not to perform suffering on the page, it is to make meaning, identify patterns, and maintain a relationship with yourself that illness can otherwise erode.
 

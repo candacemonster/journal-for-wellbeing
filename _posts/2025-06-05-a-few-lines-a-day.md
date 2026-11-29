@@ -55,7 +55,7 @@ That *counts*, and it’s enough. If you want even more gentle formats, [simple 
 
 - **If ritual helps you start,** here’s a [gentle outline]({{ site.baseurl }}/journaling-ritual/).
 - **If you need permission to begin in the mess,** visit [Start Where You Are]({{ site.baseurl }}/start-where-you-are/).
-- **Low energy? Try [Journaling Through Fatigue]({{ site.baseurl }}/journaling-through-fatigue/)).**
+- **Low energy? Try [Journaling Through Fatigue]({{ site.baseurl }}/journaling-through-fatigue/).**
 
 ---
 
@@ -73,4 +73,4 @@ That’s enough to start changing your brain, and the tone of your inner life.
 
 ---
 
-**What would your “few lines” look like today?** Share a snippet below, or carry your lines quietly for yourself.
+**What would your “few lines” look like today?** Carry them quietly for yourself, or jot them down somewhere just for you.

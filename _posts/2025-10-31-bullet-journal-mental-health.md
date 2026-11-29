@@ -12,7 +12,7 @@ featured: false
 hidden: false
 ---
 
-If you have spent any time around bullet journaling online, you will have noticed that the aesthetic pressure is considerable: elaborate spreads, colour-coded systems, hand-lettered monthly covers that take hours to set up and cause real anxiety when the first imperfect entry ruins the page.
+If you have spent any time around bullet journaling online, you will have noticed that the aesthetic pressure is considerable: elaborate spreads, color-coded systems, hand-lettered monthly covers that take hours to set up and cause real anxiety when the first imperfect entry ruins the page.
 
 None of that is required for mental health journaling, and arguably most of it is counterproductive.
 
@@ -42,7 +42,7 @@ Simple formats that work:
 - **Numbers 1–5** (or 1–10), quick, comparable, works well for graphs
 - **Single word**, "flat", "okay", "good", "anxious", "grounded", captures quality rather than intensity
 - **Emotion wheel symbol**, a small dot placed in a circle divided into emotion sectors
-- **Colour shading**, shade a small box with a colour from a pre-defined key
+- **Color shading**, shade a small box with a color from a pre-defined key
 
 One line per day. You do not need more than that to build a useful picture.
 
@@ -84,9 +84,9 @@ That is the whole system. No elaborate future logs, no complex habit trackers (u
 
 **5. Simple Habit Tracking (Optional)**
 
-If there are specific behaviours that support your mental health, exercise, medication, sleep before midnight, time outdoors, a relaxation practice, a simple grid tracker can help. Weeks across the top, habits down the left side, tick or colour each box when done.
+If there are specific behaviors that support your mental health, exercise, medication, sleep before midnight, time outdoors, a relaxation practice, a simple grid tracker can help. Weeks across the top, habits down the left side, tick or color each box when done.
 
-The research on habit tracking shows that the visual record of streaks creates positive feedback, but it is important not to use it punitively. Missing days are information, not failure. A useful habit tracker for mental health uses neutral colours (not a red-for-failure system) and notes *why* you missed a day as well as whether you did.
+A visual record of streaks can create positive feedback, but it is important not to use it punitively. Missing days are information, not failure. A useful habit tracker for mental health uses neutral colors (not a red-for-failure system) and notes *why* you missed a day as well as whether you did.
 
 ---
 
@@ -96,7 +96,7 @@ The research on habit tracking shows that the visual record of streaks creates p
 
 **Skip the elaborate monthly spread** if setting it up takes more than ten minutes. The value is in the use, not the setup.
 
-**Skip colour-coding systems** that require you to have a full set of pens available or that create anxiety when you use the wrong colour.
+**Skip color-coding systems** that require you to have a full set of pens available or that create anxiety when you use the wrong color.
 
 **Skip daily to-do lists** if you are already using a task management system. Don't duplicate your system.
 

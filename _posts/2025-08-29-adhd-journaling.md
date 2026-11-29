@@ -28,11 +28,11 @@ ADHD is associated with specific challenges that journaling, when adapted, can g
 
 **Working memory gaps.** ADHD brains often lose context quickly, a conversation, a feeling, a plan, before it has a chance to land anywhere permanent. A brief daily journal entry can act as an external working-memory system.
 
-**Emotional dysregulation.** Research consistently identifies emotional dysregulation as a core, if under-discussed, feature of ADHD. People with ADHD often experience emotions with greater intensity and have more difficulty managing them. Expressive writing, even short bursts, has been shown to help with emotion processing and reduce the time it takes to recover from emotional flooding.
+**Emotional dysregulation.** Research consistently identifies emotional dysregulation as a core, if under-discussed, feature of ADHD. People with ADHD often experience emotions with greater intensity and have more difficulty managing them. Expressive writing, even in short bursts, can help with emotion processing, and some people find it helps them recover from emotional flooding a little sooner.
 
-**Impulsivity and pattern recognition.** Journaling over time creates a searchable record of decisions, reactions, and triggers that ADHD brains may not retain or connect through memory alone. This is particularly useful for understanding patterns in behaviour that feel like mysteries in the moment.
+**Impulsivity and pattern recognition.** Journaling over time creates a searchable record of decisions, reactions, and triggers that ADHD brains may not retain or connect through memory alone. This is particularly useful for understanding patterns in behavior that feel like mysteries in the moment.
 
-**Self-esteem and identity.** Many people with ADHD have accumulated years of internalised criticism about being disorganised, forgetful, or "difficult." A journal can be a place to meet yourself with less judgement than the outside world has offered.
+**Self-esteem and identity.** Many people with ADHD have accumulated years of internalised criticism about being disorganised, forgetful, or "difficult." A journal can be a place to meet yourself with less judgment than the outside world has offered.
 
 ---
 
@@ -61,7 +61,7 @@ Having the same questions every day removes the blank-page problem entirely. You
 - *One small intention for today:*
 
 **Bullet journal lite**
-A full bullet journal system can quickly become a hyperfocus trap and then an abandoned project. A "bullet journal lite" approach is just a dated page with short bullets: things that happened, things you noticed, things you need to remember. No legend, no migration, no colour-coding required.
+A full bullet journal system can quickly become a hyperfocus trap and then an abandoned project. A "bullet journal lite" approach is just a dated page with short bullets: things that happened, things you noticed, things you need to remember. No legend, no migration, no color-coding required.
 
 **Voice journaling (counts entirely)**
 Talk-to-text apps, voice memos, or simply speaking aloud while driving or walking can be journal entries. There is a [full guide to voice journaling]({{ site.baseurl }}/voice-journaling/) if this format resonates. ADHD brains are often more articulate spoken than written. You can transcribe later (or never), the processing still happens.
@@ -111,6 +111,6 @@ These prompts are short, specific, and bounded, designed so you know exactly whe
 
 ### A Note on Consistency (And Forgiving Yourself When It Breaks)
 
-ADHD brains are not inconsistent because they are lazy or undisciplined. They are inconsistent because the dopaminergic and executive systems that support sustained, routine behaviour work differently. A journaling practice that accommodates this, that is flexible, short, low-stakes, and self-compassionate about gaps, is not a lesser practice. It is a more honest and sustainable one.
+ADHD brains are not inconsistent because they are lazy or undisciplined. They are inconsistent because the dopaminergic and executive systems that support sustained, routine behavior work differently. A journaling practice that accommodates this, that is flexible, short, low-stakes, and self-compassionate about gaps, is not a lesser practice. It is a more honest and sustainable one.
 
 When you miss days (and you will), the only habit worth building is the habit of returning without shame. Every entry, however brief, is evidence that you came back. The [guide to returning without shame]({{ site.baseurl }}/return-to-journal-without-shame/) was written for exactly this moment. And [simple journaling formats for overthinkers]({{ site.baseurl }}/simple-journaling-formats-for-overthinkers/) pairs well with an ADHD brain.

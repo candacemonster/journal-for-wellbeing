@@ -24,7 +24,7 @@ Journaling can gently interrupt the story. Not by replacing it with forced optim
 
 Several studies have found that expressive writing and self-affirmation journaling can improve self-esteem and self-concept. Research by Claude Steele and colleagues on self-affirmation theory shows that reflecting on personal values and qualities that genuinely matter to you can buffer against threats to self-regard.
 
-A study published in *Psychological Science* found that writing about positive self-defining memories, specific moments when you acted in line with your values or showed qualities you care about, was associated with improved self-esteem and reduced anxiety after stressful events.
+Writing about moments when you acted in line with your values, or showed qualities you care about, is associated with steadier self-esteem and less anxiety after stressful events.
 
 The important note: the research consistently shows that *specific, genuine* self-reflection and self-affirmation is effective, whereas vague, general, or forced positivity ("I am great," "I love myself") often has little or even a counter-productive effect on people with low self-esteem. The journal works best when it is honest.
 
@@ -43,7 +43,7 @@ You do not have to silence the inner critic. You just have to stop giving it the
 ### Formats That Build Confidence Over Time
 
 **The evidence log**
-Each day, write one thing you did that your inner critic would minimise or dismiss: a task completed, a moment of honesty, a kind thing you did, something you managed despite finding it hard. This is not a brag list. It is a record that counters selective memory.
+Each day, write one thing you did that your inner critic would minimize or dismiss: a task completed, a moment of honesty, a kind thing you did, something you managed despite finding it hard. This is not a brag list. It is a record that counters selective memory.
 
 **The values inventory**
 Write down three to five qualities or values you genuinely care about in yourself or others (kindness, curiosity, reliability, creativity). Then write a specific, true story from your life that demonstrates one of them in action. Keep this as a reference point.
@@ -104,4 +104,4 @@ Confidence is not the absence of self-doubt. It is the ability to act alongside 
 
 If self-doubt has an anxious quality, [journaling for anxiety]({{ site.baseurl }}/journaling-for-anxiety/) addresses it directly. [Journaling for self-compassion]({{ site.baseurl }}/journaling-for-self-compassion/) builds the inner support that confidence rests on, and if you’ve been away from the page a while, [returning to journaling without shame]({{ site.baseurl }}/return-to-journal-without-shame/) can help you come back gently.
 
-You are already practising it.
+You are already practicing it.

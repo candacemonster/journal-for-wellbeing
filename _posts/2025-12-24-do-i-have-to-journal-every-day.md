@@ -18,7 +18,7 @@ If you worry that missing a day or writing inconsistently means journaling will 
 
 ### What Studies Say About Frequency
 
-Early expressive writing studies often used protocols of 15 to 20 minutes per day for 3 to 4 consecutive days, and many participants saw benefits. More recent work suggests that writing a few times per week, consistently over several weeks or months, can also support mental health and emotional clarity. Some studies have found that journaling interventions lasting 30 days or longer tend to show stronger effects for depression and distress than very short interventions, but this does not mean you must write every single day to see benefit.
+Early expressive writing studies often used protocols of 15 to 20 minutes per day for 3 to 4 consecutive days, and many participants saw benefits. More recent work suggests that writing a few times per week, consistently over several weeks or months, can also support mental health and emotional clarity. Journaling kept up over weeks tends to show stronger effects than a single session or two, but this does not mean you must write every single day to see benefit.
 
 The pattern that emerges across research is that regularity and duration over time matter more than daily perfection. Writing 3 times per week for 8 weeks will likely be more helpful than writing every day for one week and then stopping.
 
