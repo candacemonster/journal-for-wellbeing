@@ -10,9 +10,35 @@ excerpt: "Writing to a past version of yourself can be a powerful way to process
 date: 2025-12-12 10:19:11 +0000
 featured: false
 hidden: false
+redirect_from: [/prompt-write-to-a-past-self/]
+last_modified_at: 2026-11-28
 ---
 
 Writing to a past version of yourself can be a powerful way to process old experiences with more understanding and care. It lets you offer the support you did not have then, and can soften shame and self-blame.
+
+---
+
+### The Quick Version
+
+Short on time? Here is the two-minute version. This prompt is an invitation, not to edit their story, but to witness it.
+
+Pick a past self you still feel protective, ashamed, tender, or angry about. Write them a letter. No fixing. No "you should have." Just presence.
+
+Possible opening lines:
+
+- "I remember how lonely it felt when..."
+- "You didn't deserve how silent everyone was."
+- "I see now how hard you were trying."
+- "You were never the problem."
+- "No one told you it was okay to feel that."
+
+And to close:
+
+- "I'm here now."
+- "You weren't wrong to need more."
+- Or your own true line, written gently.
+
+Give that self what was missing: naming, warmth, a steady voice that doesn't leave. Presence heals wounds that solutions alone cannot. If tears come, or if you need to stop, know that honoring the feeling *is* progress.
 
 ---
 

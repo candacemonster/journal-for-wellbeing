@@ -10,6 +10,8 @@ excerpt: "A gentle collection of tiny grounding practices. Pick one, pause a min
 date: 2025-08-01 11:16:14 +0000
 featured: true
 hidden: false
+redirect_from: [/grounding-practices-to-pair-with-journaling/]
+last_modified_at: 2026-11-28
 ---
 
 Not every day has room for long journaling sessions. Sometimes what we most need is to *land*, right where we are, one notch lower in tension, one notch higher in presence.  
@@ -17,7 +19,8 @@ The following micro grounding practices are deliberately small. Each can help yo
 **Science shows** that even a few conscious breaths can calm your nervous system and support emotional balance (see: Dr. Stephen Porges’ polyvagal theory).
 
 Pick one practice. Give yourself permission to let it be enough.  
-_You can always journal a few lines after, but that's always optional._
+_You can always journal a few lines after, but that's always optional._  
+You can use a practice before you write to help you arrive and settle, or after you write to close the session and transition back into the rest of your day.
 
 ---
 
@@ -81,6 +84,33 @@ Example: “Jaw tight.” → “Unclench, soften tongue.”
 ## 12. Glimmer Catch  
 Notice one tiny neutral-or-pleasant detail: pattern of shadow, dog’s sigh, a breeze. Give it a full breath of attention.  
 Journal: “Glimmer = ___.”
+
+---
+
+## 13. Progressive Muscle Relaxation (Short Version)  
+Tense your shoulders up toward your ears and hold for 3 seconds, then release and let them drop. Notice the difference between tension and relaxation. You can do the same with your hands (make fists, then release), your face (scrunch it up, then soften), or your whole body if you have a bit more time.  
+_This practice helps release physical tension that can build up while you are writing about hard things._
+
+## 14. Orienting to the Room  
+Without moving your head much, let your eyes slowly scan the room or space you are in. Notice colors, shapes, light, and objects. Let your gaze rest on something that feels neutral or pleasant.  
+_This practice can help you feel more located in space and less trapped in your inner experience._
+
+## 15. Gentle Movement or Stretching  
+Stand up and stretch your arms overhead, roll your shoulders back a few times, twist gently from side to side, or do a few slow neck rolls. Even 30 seconds of gentle movement can shift your state and help you feel more embodied.  
+_If you have been sitting and writing for a while, movement before you close your journal can help you transition and release any held tension._
+
+---
+
+## How to Choose Which Practice to Use
+
+If you are feeling:
+
+- **Anxious or activated:** try 5-4-3-2-1, Support Point Check, or Temperature Shift.
+- **Spacey or numb:** try Temperature Shift, Gentle Movement, or a Micro Body Scan.
+- **Sad or tender:** try Single Sensation Anchor, Exhale Lengthening, or Glimmer Catch.
+- **Overwhelmed:** try Support Point Check, Orienting to the Room, or Exhale Lengthening.
+
+You can rotate through a few favorites and notice over time which ones feel most regulating for you. The goal is not to do grounding perfectly, it is to give your nervous system a small, kind signal that you are safe and present.
 
 ---
 
