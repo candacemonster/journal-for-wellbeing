@@ -47,17 +47,14 @@
     <circle cx="1050" cy="560" r="1.5"/>
   </g>
 
-  <!-- Text backdrop -->
-  <rect x="0" y="215" width="1200" height="215" fill="#111e24" opacity="0.58"/>
-
   <!-- Category -->
-  <text x="600" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5aa8c0" text-anchor="middle" letter-spacing="5">MENTAL HEALTH · WELLBEING</text>
+  
 
   <!-- Title -->
-  <text x="600" y="318" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="normal" fill="#e4f4f8" text-anchor="middle">Journaling for Teenagers</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="368" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#5aa8c0" text-anchor="middle" font-style="italic">A Guide for Teens and the Adults Who Care About Them</text>
+  
 
   <!-- Divider -->
   <line x1="450" y1="396" x2="576" y2="396" stroke="#1a3040" stroke-width="0.8"/>
@@ -65,5 +62,5 @@
   <line x1="624" y1="396" x2="750" y2="396" stroke="#1a3040" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="440" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#112028" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

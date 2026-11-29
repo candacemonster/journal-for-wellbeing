@@ -76,13 +76,13 @@
   <rect x="0" y="195" width="1200" height="240" fill="#0e1a1c" opacity="0.6"/>
 
   <!-- Category -->
-  <text x="600" y="232" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#70b8c8" text-anchor="middle" letter-spacing="5">PROMPTS · SEASONAL · REFLECTION</text>
+  
 
   <!-- Title -->
-  <text x="600" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="normal" fill="#e8f8f8" text-anchor="middle">New Year Journal Prompts</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#70b8c8" text-anchor="middle" font-style="italic">Gentle Questions for the Turn of the Year</text>
+  
 
   <!-- Divider -->
   <line x1="440" y1="380" x2="572" y2="380" stroke="#2a4a52" stroke-width="0.8"/>
@@ -90,5 +90,5 @@
   <line x1="628" y1="380" x2="760" y2="380" stroke="#2a4a52" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="424" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3840" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

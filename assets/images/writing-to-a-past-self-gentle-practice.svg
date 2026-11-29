@@ -50,17 +50,14 @@
     <path d="M41,400 Q78,382 86,358 Q62,374 41,392" fill="#c8a860" opacity="0.4"/>
   </g>
 
-  <!-- Text backdrop -->
-  <rect x="0" y="218" width="1200" height="210" fill="#1e1508" opacity="0.65"/>
-
   <!-- Category -->
-  <text x="600" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c8983a" text-anchor="middle" letter-spacing="5">PRACTICE · SELF-COMPASSION</text>
+  
 
   <!-- Title -->
-  <text x="600" y="313" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="normal" fill="#f0e4cc" text-anchor="middle">Writing to a Past Self</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="363" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#c8983a" text-anchor="middle" font-style="italic">A Step by Step Gentle Practice</text>
+  
 
   <!-- Divider -->
   <line x1="450" y1="391" x2="576" y2="391" stroke="#2c1e0a" stroke-width="0.8"/>
@@ -68,5 +65,5 @@
   <line x1="624" y1="391" x2="750" y2="391" stroke="#2c1e0a" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="435" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#201508" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

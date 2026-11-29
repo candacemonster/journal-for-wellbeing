@@ -25,20 +25,20 @@
   <ellipse cx="600" cy="290" rx="460" ry="110" fill="#1e3045" opacity="0.7"/>
 
   <!-- Category label -->
-  <text x="600" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#6aadd4" text-anchor="middle" letter-spacing="4">WELLBEING · MENTAL HEALTH</text>
+  
 
   <!-- Main title -->
-  <text x="600" y="275" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="normal" fill="#f0ece4" text-anchor="middle">Journaling for Depression</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#b8cce0" text-anchor="middle" font-style="italic">A Gentle, Low-Pressure Guide</text>
+  
 
   <!-- Divider -->
   <line x1="470" y1="365" x2="730" y2="365" stroke="#4a7fa5" stroke-width="1"/>
   <circle cx="600" cy="365" r="3" fill="#6aadd4"/>
 
   <!-- Brand footer -->
-  <text x="600" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#5e7d9a" text-anchor="middle" letter-spacing="2">JOURNAL FOR WELLBEING</text>
+  
 
   <!-- Corner decorative dots -->
   <circle cx="100" cy="100" r="3" fill="#2c3d54"/>

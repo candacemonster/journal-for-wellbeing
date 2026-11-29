@@ -227,6 +227,14 @@ permalink: /zen-garden/
 @media (max-width:400px) {
   .zg-btn { padding:6px 8px; font-size:0.75rem; }
 }
+
+  /* Toolbar + header tightening, 2026-11-29: one-row toolbar, tray higher on the page */
+  @media (min-width: 701px) {
+    #zg-toolbar { flex-wrap: nowrap; gap: 4px; }
+    .zg-btn { padding: 6px 9px; font-size: 0.78rem; }
+  }
+  #zg-toolbar { margin-bottom: 8px; }
+  .zg-lead { margin-bottom: 12px; }
 </style>
 
 <div id="zg-tool">
@@ -234,7 +242,7 @@ permalink: /zen-garden/
     <div id="zg-fs-wrap">
 
       <!-- Normal header (hidden in fullscreen) -->
-      <header id="zg-normal-header" style="margin-bottom:18px;">
+      <header id="zg-normal-header" style="margin-bottom:10px;">
         <div class="zg-pill">&#9675; Quiet Tool</div>
         <h1>Still Water Zen Garden</h1>
         <p class="zg-lead">

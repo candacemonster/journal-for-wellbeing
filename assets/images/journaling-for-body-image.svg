@@ -33,17 +33,14 @@
     <path d="M31,300 Q66,282 74,258 Q52,276 31,292" fill="#d0a8a0" opacity="0.35"/>
   </g>
 
-  <!-- Text backdrop -->
-  <rect x="0" y="218" width="1200" height="208" fill="#1e1618" opacity="0.6"/>
-
   <!-- Category -->
-  <text x="600" y="254" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c080a0" text-anchor="middle" letter-spacing="5">WELLBEING · MENTAL HEALTH</text>
+  
 
   <!-- Title -->
-  <text x="600" y="318" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="normal" fill="#f0e8ec" text-anchor="middle">Journaling for Body Image</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="368" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#c080a0" text-anchor="middle" font-style="italic">Writing Towards Neutrality, Not Positivity</text>
+  
 
   <!-- Divider -->
   <line x1="450" y1="396" x2="576" y2="396" stroke="#3a2028" stroke-width="0.8"/>
@@ -51,5 +48,5 @@
   <line x1="624" y1="396" x2="750" y2="396" stroke="#3a2028" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="440" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#201018" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

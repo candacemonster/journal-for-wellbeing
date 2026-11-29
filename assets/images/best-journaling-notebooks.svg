@@ -47,14 +47,14 @@
   <line x1="568" y1="412" x2="832" y2="412" stroke="#e4ddd0" stroke-width="1"/>
 
   <!-- Category label — placed on the upper journal area -->
-  <text x="695" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c5a87a" text-anchor="middle" letter-spacing="4">WELLBEING · GETTING STARTED</text>
+  
 
   <!-- Main title across the journal spread -->
-  <text x="695" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="normal" fill="#2c2416" text-anchor="middle">Best Journaling Notebooks</text>
-  <text x="695" y="338" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="normal" fill="#2c2416" text-anchor="middle">for Mental Health</text>
+  
+  
 
   <!-- Subtitle -->
-  <text x="695" y="386" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#8a6e5c" text-anchor="middle" font-style="italic">What to Look For and Why It Matters</text>
+  
 
   <!-- Divider -->
   <line x1="570" y1="408" x2="680" y2="408" stroke="#c5a87a" stroke-width="0.8"/>
@@ -62,5 +62,5 @@
   <line x1="710" y1="408" x2="820" y2="408" stroke="#c5a87a" stroke-width="0.8"/>
 
   <!-- Brand footer -->
-  <text x="695" y="446" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#b09070" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

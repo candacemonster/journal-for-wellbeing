@@ -39,13 +39,13 @@
   <ellipse cx="520" cy="230" rx="440" ry="105" fill="#161828" opacity="0.7"/>
 
   <!-- Category label -->
-  <text x="520" y="163" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#9090c0" text-anchor="middle" letter-spacing="5">WELLBEING · MENTAL HEALTH</text>
+  
 
   <!-- Main title line 1 -->
-  <text x="520" y="222" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="normal" fill="#ece8f8" text-anchor="middle">Journaling for Loneliness</text>
+  
 
   <!-- Subtitle -->
-  <text x="520" y="274" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#a0a0d0" text-anchor="middle" font-style="italic">Writing When You Feel Unseen</text>
+  
 
   <!-- Ornamental divider -->
   <line x1="356" y1="302" x2="490" y2="302" stroke="#6060a0" stroke-width="0.8"/>
@@ -53,5 +53,5 @@
   <line x1="550" y1="302" x2="684" y2="302" stroke="#6060a0" stroke-width="0.8"/>
 
   <!-- Brand footer -->
-  <text x="520" y="346" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#4a4a7a" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

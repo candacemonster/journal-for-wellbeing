@@ -58,17 +58,14 @@
     <circle cx="150" cy="500" r="2" opacity="0.35"/>
   </g>
 
-  <!-- Text backdrop -->
-  <rect x="0" y="190" width="1200" height="240" fill="#1c1608" opacity="0.6"/>
-
   <!-- Category -->
-  <text x="600" y="225" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c8a040" text-anchor="middle" letter-spacing="5">PRACTICE · WELLBEING</text>
+  
 
   <!-- Title -->
-  <text x="600" y="295" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="normal" fill="#f8f0d8" text-anchor="middle">Gratitude Journal Ideas</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="345" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#c8a040" text-anchor="middle" font-style="italic">Beyond the Obvious Three-Things List</text>
+  
 
   <!-- Divider -->
   <line x1="450" y1="374" x2="576" y2="374" stroke="#3a2c08" stroke-width="0.8"/>
@@ -76,5 +73,5 @@
   <line x1="624" y1="374" x2="750" y2="374" stroke="#3a2c08" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="418" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#221a04" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

@@ -38,13 +38,13 @@
   <rect x="100" y="130" width="900" height="140" rx="3" fill="#fff9f4" opacity="0.85"/>
 
   <!-- Category -->
-  <text x="540" y="166" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#c8a050" text-anchor="middle" letter-spacing="5">PRACTICE · GETTING STARTED</text>
+  
 
   <!-- Title -->
-  <text x="540" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="normal" fill="#2c2010" text-anchor="middle">The DIY Five-Minute Journal</text>
+  
 
   <!-- Subtitle -->
-  <text x="540" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#9a7820" text-anchor="middle" font-style="italic">Build Your Own Without Buying the Brand</text>
+  
 
   <!-- Divider -->
   <line x1="390" y1="278" x2="520" y2="278" stroke="#c8a050" stroke-width="0.8"/>
@@ -52,5 +52,5 @@
   <line x1="560" y1="278" x2="690" y2="278" stroke="#c8a050" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="540" y="535" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#b09040" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

@@ -52,13 +52,13 @@
   <ellipse cx="600" cy="285" rx="480" ry="115" fill="#101820" opacity="0.75"/>
 
   <!-- Category -->
-  <text x="600" y="218" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#8ab0d8" text-anchor="middle" letter-spacing="5">PROMPTS · SEASONAL</text>
+  
 
   <!-- Title -->
-  <text x="600" y="278" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="normal" fill="#ece8f8" text-anchor="middle">Winter Journal Prompts</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#8ab0d8" text-anchor="middle" font-style="italic">20 Gentle Prompts for the Quiet Season</text>
+  
 
   <!-- Divider with snowflake dot -->
   <line x1="440" y1="358" x2="572" y2="358" stroke="#4a6888" stroke-width="0.8"/>
@@ -66,5 +66,5 @@
   <line x1="628" y1="358" x2="760" y2="358" stroke="#4a6888" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="402" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#304858" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

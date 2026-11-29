@@ -46,17 +46,14 @@
   <line x1="230" y1="314" x2="970" y2="314" stroke="#4a5060" stroke-width="0.8" stroke-dasharray="6,6" opacity="0.3"/>
   <polygon points="970,310 982,314 970,318" fill="#4a5060" opacity="0.3"/>
 
-  <!-- Text backdrop -->
-  <rect x="0" y="210" width="1200" height="220" fill="#181c20" opacity="0.65"/>
-
   <!-- Category -->
-  <text x="600" y="247" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#8898a8" text-anchor="middle" letter-spacing="5">WELLBEING · MENTAL HEALTH</text>
+  
 
   <!-- Title -->
-  <text x="600" y="314" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="normal" fill="#e8e4f0" text-anchor="middle">Journaling for Perfectionism</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="364" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#8898a8" text-anchor="middle" font-style="italic">Writing Through the Inner Critic</text>
+  
 
   <!-- Divider -->
   <line x1="450" y1="392" x2="576" y2="392" stroke="#2a3040" stroke-width="0.8"/>
@@ -64,5 +61,5 @@
   <line x1="624" y1="392" x2="750" y2="392" stroke="#2a3040" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="436" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e2428" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

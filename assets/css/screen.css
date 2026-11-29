@@ -1244,3 +1244,21 @@ iframe {
   display: none !important;
 }
 
+/* ── Design fixes, 2026-11-29 ─────────────────────────────────────── */
+/* Page layouts (About, Contact, etc.): quieter section-heading hierarchy */
+.layout-page .article-post h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 2.5rem;
+}
+/* Explore band: drop the unrelated photo, keep a soft plain band */
+.jumbotron.fortags {
+  background-image: none;
+  background-color: #ece5d8;
+  height: auto;
+  min-height: 0;
+}
+.jumbotron.fortags:before {
+  display: none;
+}

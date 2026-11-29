@@ -31,15 +31,15 @@
   <ellipse cx="540" cy="285" rx="500" ry="115" fill="#261f18" opacity="0.8"/>
 
   <!-- Category label -->
-  <text x="540" y="215" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c9a76e" text-anchor="middle" letter-spacing="5">PROMPTS · SELF-DISCOVERY</text>
+  
 
   <!-- Main title line 1 -->
-  <text x="540" y="275" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="normal" fill="#f5ede0" text-anchor="middle">Shadow Work</text>
+  
   <!-- Main title line 2 -->
-  <text x="540" y="335" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="normal" fill="#f5ede0" text-anchor="middle">Journal Prompts</text>
+  
 
   <!-- Subtitle -->
-  <text x="540" y="382" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#b89870" text-anchor="middle" font-style="italic">A Gentle Introduction for Beginners</text>
+  
 
   <!-- Ornamental divider -->
   <line x1="390" y1="408" x2="520" y2="408" stroke="#c9a76e" stroke-width="0.8"/>
@@ -47,5 +47,5 @@
   <line x1="560" y1="408" x2="690" y2="408" stroke="#c9a76e" stroke-width="0.8"/>
 
   <!-- Brand footer -->
-  <text x="540" y="455" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#7a6248" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>

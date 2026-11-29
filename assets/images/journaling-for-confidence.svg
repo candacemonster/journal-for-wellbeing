@@ -26,15 +26,15 @@
   <rect x="160" y="155" width="880" height="250" rx="4" fill="#fff9f0" opacity="0.7"/>
 
   <!-- Category -->
-  <text x="600" y="194" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#c49020" text-anchor="middle" letter-spacing="5">WELLBEING · SELF-COMPASSION</text>
+  
 
   <!-- Title line 1 -->
-  <text x="600" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="normal" fill="#2c2010" text-anchor="middle">Journaling for Confidence</text>
+  
   <!-- Title line 2 -->
-  <text x="600" y="308" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="normal" fill="#2c2010" text-anchor="middle">and Self-Esteem</text>
+  
 
   <!-- Subtitle -->
-  <text x="600" y="354" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#9a7820" text-anchor="middle" font-style="italic">Writing a Kinder Story About Yourself</text>
+  
 
   <!-- Divider -->
   <line x1="456" y1="376" x2="580" y2="376" stroke="#d4a830" stroke-width="0.8"/>
@@ -42,5 +42,5 @@
   <line x1="620" y1="376" x2="744" y2="376" stroke="#d4a830" stroke-width="0.8"/>
 
   <!-- Brand -->
-  <text x="600" y="414" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#b09030" text-anchor="middle" letter-spacing="3">JOURNAL FOR WELLBEING</text>
+  
 </svg>
