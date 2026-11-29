@@ -107,7 +107,7 @@ That’s a bridge. Gratitude can wait. Presence always comes first.
 
 ### Optional Download
 
-Want a gentle 7-day printable for highs and lows? **[Download here]** (add your link when ready)
+Want a gentle 7-day printable for highs and lows? [Get the 7-day printable]({{ site.baseurl }}/gratitude-7-day-printable/) and print it, or save it as a PDF.
 
 ---
 
