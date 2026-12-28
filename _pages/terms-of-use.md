@@ -33,4 +33,4 @@ Please engage with the site respectfully. Any misuse, scraping, or attempts to d
 ### 6. Contact
 
 Questions? Kindly email:  
-📧 [journalforwellbeing@gmail.com](mailto:journalforwellbeing@gmail.com)
+Email: [journalforwellbeing@gmail.com](mailto:journalforwellbeing@gmail.com)
