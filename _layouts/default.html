@@ -38,7 +38,7 @@
   <!-- Bootstrap CSS: non-blocking preload to eliminate render-blocking -->
   <link rel="preload" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
   <noscript><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous"></noscript>
-  <link href="{{ site.baseurl }}/assets/css/screen.css?v=20261129" rel="stylesheet">
+  <link href="{{ site.baseurl }}/assets/css/screen.css?v=20261228" rel="stylesheet">
   <!-- Google AdSense (global script) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6236889265406066" crossorigin="anonymous"></script>
   <!-- Google Analytics -->
@@ -62,10 +62,10 @@
   <div class="container pr-0">
     <a class="navbar-brand" href="{{ site.baseurl }}/" style="text-decoration:none; display:inline-block; line-height:1; padding:4px 0;">
       <div style="font-family:Georgia,'Times New Roman',serif; display:flex; flex-direction:column; gap:0; line-height:1.05;">
-        <span style="font-size:12px; color:#8b6fc4; letter-spacing:4px; margin-bottom:4px;">✦</span>
-        <span style="font-size:28px; font-weight:700; color:#2a2118; letter-spacing:-0.3px;">Journal for</span>
-        <span style="font-size:26px; font-weight:400; font-style:italic; color:#6b4fa0;">Wellbeing</span>
-        <span style="display:block; width:36px; height:2px; background:#9b2f2f; border-radius:2px; margin-top:6px;"></span>
+        <span style="font-size:12px; color:#c08552; letter-spacing:4px; margin-bottom:4px;">✦</span>
+        <span style="font-size:28px; font-weight:700; color:#3a322a; letter-spacing:-0.3px;">Journal for</span>
+        <span style="font-size:26px; font-weight:400; font-style:italic; color:#5f7a57;">Wellbeing</span>
+        <span style="display:block; width:36px; height:2px; background:#c08552; border-radius:2px; margin-top:6px;"></span>
       </div>
     </a>
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMediumish" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -80,7 +80,7 @@
           <a class="nav-link" href="{{ site.baseurl }}/about/">About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link{% if page.url contains 'gentle-journaling-companion' %} active{% endif %}" href="{{ site.baseurl }}/gentle-journaling-companion/" style="color:#9f7aea;font-weight:600;">✨ Writing Companion</a>
+          <a class="nav-link{% if page.url contains 'gentle-journaling-companion' %} active{% endif %}" href="{{ site.baseurl }}/gentle-journaling-companion/" style="color:#5f7a57;font-weight:600;">Writing Companion</a>
         </li>
         <li class="nav-item">
           <a class="nav-link{% if page.url contains 'zen-garden' %} active{% endif %}" href="{{ site.baseurl }}/zen-garden/" style="color:#5a7a4e;font-weight:600;">○ Zen Garden</a>
@@ -172,7 +172,7 @@
   <script defer src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
   <script defer src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
-  <script defer src="{{ site.baseurl }}/assets/js/mediumish.js?v=20261129"></script>
+  <script defer src="{{ site.baseurl }}/assets/js/mediumish.js?v=20261228"></script>
   {% if site.lazyimages == "enabled" %}
   <script defer src="{{ site.baseurl }}/assets/js/lazyload.js"></script>
   {% endif %}
@@ -181,15 +181,15 @@
   {% endif %}
 
   <!-- Cookie Consent Banner -->
-  <div id="cookie-consent-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:#fff; border-top:1px solid #e8e0f0; box-shadow:0 -2px 12px rgba(107,79,160,0.1); padding:14px 24px; font-family:Georgia,'Times New Roman',serif; font-size:0.88rem; color:#3a2e2e;">
+  <div id="cookie-consent-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:#fdfbf8; border-top:1px solid #e8ddd0; box-shadow:0 -2px 12px rgba(90,70,50,0.08); padding:14px 24px; font-family:Georgia,'Times New Roman',serif; font-size:0.88rem; color:#3a322a;">
     <div style="max-width:900px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; gap:12px; justify-content:space-between;">
       <p style="margin:0; line-height:1.5; flex:1; min-width:220px;">
         This site uses cookies from Google to serve ads and analyse traffic. By continuing to use this site you accept its use of cookies.
-        <a href="/privacy-policy/" style="color:#6b4fa0; text-decoration:underline;">Learn more</a>.
+        <a href="/privacy-policy/" style="color:#5f7a57; text-decoration:underline;">Learn more</a>.
       </p>
       <div style="display:flex; gap:10px; flex-shrink:0;">
-        <button onclick="acceptCookies()" style="background:#6b4fa0; color:#fff; border:none; border-radius:6px; padding:8px 20px; font-size:0.88rem; cursor:pointer; font-family:inherit;">Accept</button>
-        <button onclick="declineCookies()" style="background:transparent; color:#6b4fa0; border:1px solid #c9b8e8; border-radius:6px; padding:8px 16px; font-size:0.88rem; cursor:pointer; font-family:inherit;">Decline</button>
+        <button onclick="acceptCookies()" style="background:#5f7a57; color:#fff; border:none; border-radius:999px; padding:8px 20px; font-size:0.88rem; cursor:pointer; font-family:inherit;">Accept</button>
+        <button onclick="declineCookies()" style="background:transparent; color:#5f7a57; border:1px solid #b9c8b2; border-radius:999px; padding:8px 16px; font-size:0.88rem; cursor:pointer; font-family:inherit;">Decline</button>
       </div>
     </div>
   </div>

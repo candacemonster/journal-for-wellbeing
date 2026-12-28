@@ -1,33 +1,34 @@
 ﻿/* 
-Template Name: Mediumish â€“ Desert Pastel Redesign
+Template Name: Mediumish, soft journal redesign
 Journal for Wellbeing
 */
 
 /* =============================================
-   DESIGN TOKENS â€“ desert pastel palette
+   DESIGN TOKENS: sage, clay, and warm paper palette
    ============================================= */
 :root {
   --bg:           #f5f0ea;
   --surface:      #fdfbf8;
   --surface-alt:  #ede5d8;
-  --border:       rgba(139, 111, 196, 0.15);
-  --text:         #2a2118;
+  --border:       rgba(180, 154, 120, 0.28);
+  --text:         #3a322a;
   --text-muted:   #6b5a4a;
-  --accent:       #6b4fa0;
-  --accent-hover: #5a3d8a;
-  --accent-light: rgba(139, 111, 196, 0.10);
-  --sage:         #8FA888;
-  --sage-hover:   #718A69;
+  --accent:       #5f7a57;
+  --accent-hover: #4f6a4a;
+  --accent-light: rgba(143, 168, 136, 0.16);
+  --sage:         #7d9b76;
+  --sage-hover:   #5f7a57;
   --sand:         #D4B896;
-  --blush:        #c4b5fd;
-  --gold:         #9b2f2f;
+  --blush:        #c9a0a0;
+  --clay:         #c08552;
+  --gold:         #c08552;
   --nav-bg:       rgba(245, 240, 234, 0.97);
   --footer-bg:    #e8ddd0;
-  --shadow-sm:    0 2px 8px rgba(42, 33, 24, 0.07);
-  --shadow-md:    0 4px 20px rgba(42, 33, 24, 0.10);
-  --shadow-lg:    0 8px 32px rgba(42, 33, 24, 0.13);
-  --radius:       12px;
-  --radius-sm:    6px;
+  --shadow-sm:    0 2px 10px rgba(90, 70, 50, 0.05);
+  --shadow-md:    0 6px 24px rgba(90, 70, 50, 0.08);
+  --shadow-lg:    0 10px 36px rgba(90, 70, 50, 0.10);
+  --radius:       16px;
+  --radius-sm:    10px;
   --radius-pill:  999em;
   --transition:   all 0.25s ease;
 }
@@ -83,7 +84,7 @@ pre {
    ============================================= */
 .mediumnavigation {
   background: var(--nav-bg);
-  box-shadow: 0 2px 12px rgba(90, 60, 35, 0.08);
+  box-shadow: 0 2px 14px rgba(90, 70, 50, 0.06);
   transition: top 0.2s ease-in-out;
   border-bottom: 1px solid var(--border);
 }
@@ -190,7 +191,7 @@ pre {
 }
 
 section {
-  margin-bottom: 20px;
+  margin-bottom: 28px;
 }
 
 section.recent-posts {
@@ -321,7 +322,7 @@ section.recent-posts {
 }
 
 .card-body {
-  padding: 1.2rem;
+  padding: 1.35rem;
 }
 
 .card-footer {
@@ -501,7 +502,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 blockquote {
-  border-left: 4px solid var(--sand);
+  border-left: 4px solid var(--clay);
   padding: 0.5rem 1.25rem;
   font-style: italic;
   color: var(--text-muted);
@@ -769,7 +770,7 @@ ul.tags li a:hover {
    ALERT BAR (newsletter)
    ============================================= */
 .alertbar {
-  box-shadow: 0 -3px 16px rgba(90, 60, 35, 0.10);
+  box-shadow: 0 -3px 16px rgba(90, 70, 50, 0.08);
   position: fixed;
   bottom: 0;
   left: 0;
@@ -1261,4 +1262,39 @@ iframe {
 }
 .jumbotron.fortags:before {
   display: none;
+}
+
+/* Soft journal redesign, 2026-12-28: sage, clay, and warm paper */
+body {
+  background-color: var(--bg);
+}
+.section-title span {
+  border-bottom-color: var(--clay);
+}
+.listfeaturedtag,
+.card {
+  box-shadow: var(--shadow-sm);
+}
+.jumbotron.fortags {
+  background-color: #ece5d8;
+  border-radius: var(--radius);
+}
+.jumbotron.fortags .transpdark {
+  background: rgba(95, 122, 87, 0.90);
+  border-radius: var(--radius) 0 0 var(--radius);
+}
+.jumbotron.fortags a {
+  background: rgba(253, 251, 248, 0.88);
+  border: 1px solid rgba(125, 155, 118, 0.45);
+  color: var(--text);
+  text-shadow: none;
+}
+.jumbotron.fortags a:hover {
+  background: var(--surface);
+  color: var(--accent-hover);
+}
+@media (max-width: 767px) {
+  .jumbotron.fortags .transpdark {
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
 }
