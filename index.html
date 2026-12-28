@@ -4,167 +4,139 @@ layout: default
 
 {% if page.url == "/" %}
 
-<!-- Site Intro
+<!-- Hero notebook
 ================================================== -->
-<section class="site-intro mb-4">
-  <h1 class="text-center mb-2" style="font-family:Georgia,'Times New Roman',serif;font-size:1.9rem;font-weight:700;color:#3a322a;letter-spacing:-0.3px;">Journal for Wellbeing</h1>
-  <p class="lead text-center">
-    Your quiet space for mindful journaling, emotional resilience, and the healing power of writing. Reflective prompts, honest essays, and gentle tools for your inner life.
-  </p>
+<section class="jw-hero" aria-label="Welcome">
+  <div class="jw-hero-text">
+    <p class="jw-hero-date" id="jw-hero-date">today, on this page</p>
+    <h1>A quiet place to<br><em>write it down.</em></h1>
+    <p class="jw-lede">Your quiet space for mindful journaling, emotional resilience, and the healing power of writing. Reflective prompts, honest essays, and gentle tools for your inner life.</p>
+    <div class="jw-hero-buttons">
+      <a class="jw-btn jw-btn-primary" href="#companion">Write for two minutes</a>
+      <a class="jw-btn jw-btn-outline" href="#stories">Read the latest</a>
+    </div>
+    <p class="jw-hero-note">no streaks, no fixing yourself. just a page.</p>
+  </div>
+  <div class="jw-hero-photo">
+    <img src="{{ site.baseurl }}/assets/images/journaling%201.jpg" alt="An open journal with handwriting beside a steaming cup of tea and a knitted blanket in warm light" fetchpriority="high" decoding="async">
+    <span class="jw-hero-caption">start where you are</span>
+  </div>
 </section>
 
-<!-- Gentle Journaling Companion – Homepage Highlight
+<!-- Begin
 ================================================== -->
-<section class="gjc-homepage-banner mb-5">
-  <style>
-    .gjc-homepage-banner {
-      background: linear-gradient(135deg, #fdfbf8 0%, #f5f0ea 55%, #e9efe4 100%);
-      border: 1px solid #d8dfcf;
-      border-radius: 20px;
-      padding: 36px 32px;
-      position: relative;
-      overflow: hidden;
-    }
-    .gjc-homepage-banner::before {
-      content: "";
-      position: absolute;
-      top: -30px;
-      right: -30px;
-      width: 160px;
-      height: 160px;
-      background: radial-gradient(circle, rgba(192,133,82,0.14) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .gjc-homepage-banner .gjc-hp-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #5f7a57;
-      color: #fff;
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-    .gjc-homepage-banner h2.gjc-hp-title {
-      font-size: 1.55rem;
-      font-weight: 700;
-      color: #3a322a;
-      margin: 0 0 10px;
-      line-height: 1.25;
-    }
-    .gjc-homepage-banner p.gjc-hp-desc {
-      color: #6b5a4a;
-      font-size: 0.97rem;
-      line-height: 1.65;
-      margin-bottom: 20px;
-      max-width: 660px;
-    }
-    .gjc-homepage-banner .gjc-hp-features {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-    .gjc-homepage-banner .gjc-hp-feature {
-      background: rgba(255,255,255,0.7);
-      border: 1px solid #d8dfcf;
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 0.78rem;
-      color: #6b5a4a;
-    }
-    .gjc-homepage-banner .gjc-hp-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #5f7a57;
-      color: #fff !important;
-      border-radius: 999px;
-      padding: 11px 24px;
-      font-size: 0.95rem;
-      font-weight: 600;
-      text-decoration: none !important;
-      transition: background 0.2s, transform 0.15s;
-      box-shadow: 0 4px 14px rgba(95,122,87,0.28);
-    }
-    .gjc-homepage-banner .gjc-hp-cta:hover {
-      background: #4f6a4a;
-      transform: translateY(-1px);
-    }
-    .gjc-homepage-banner .gjc-hp-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: #5f7a57 !important;
-      font-size: 0.88rem;
-      text-decoration: none;
-      margin-left: 16px;
-    }
-    .gjc-homepage-banner .gjc-hp-secondary:hover {
-      text-decoration: underline;
-    }
-    .gjc-hp-deco {
-      font-size: 4.5rem;
-      line-height: 1;
-      opacity: 0.18;
-      position: absolute;
-      bottom: 16px;
-      right: 28px;
-      pointer-events: none;
-      user-select: none;
-      color: #c08552;
-    }
-    @media (max-width: 576px) {
-      .gjc-homepage-banner {
-        padding: 24px 20px;
-      }
-      .gjc-homepage-banner h2.gjc-hp-title {
-        font-size: 1.25rem;
-      }
-      .gjc-hp-deco { display: none; }
-    }
-  </style>
-
-  <div class="gjc-hp-pill">Interactive Tool</div>
-  <h2 class="gjc-hp-title">Gentle Journaling Companion</h2>
-  <p class="gjc-hp-desc">
-    The Gentle Journaling Companion is here for those moments when your mind is loud but you
-    still want to check in with yourself. Tell it how you're feeling and how much energy you
-    have, and it will give you one soft writing prompt, a tiny grounding ritual, and a gentle
-    reminder to go slowly. It works in as little as one or two lines.
-  </p>
-  <div class="gjc-hp-features">
-    <span class="gjc-hp-feature">✦ Soft writing prompts</span>
-    <span class="gjc-hp-feature">✦ Tiny grounding rituals</span>
-    <span class="gjc-hp-feature">✦ Gentle boundaries</span>
-    <span class="gjc-hp-feature">✦ Tailored to your energy</span>
-    <span class="gjc-hp-feature">✦ Works in 1–2 lines or 10 minutes</span>
+<section class="jw-section" aria-label="Begin with how today feels">
+  <div class="jw-section-head">
+    <p class="jw-kicker">if you are new here</p>
+    <h2>Begin with how today feels</h2>
+    <p class="jw-section-sub">You do not need a routine, a perfect notebook, or the right words. Pick the line that sounds most like today.</p>
   </div>
-  <a href="{{ '/gentle-journaling-companion/' | relative_url }}" class="gjc-hp-cta">
-    Try the Companion &rarr;
-  </a>
-  <a href="{{ '/gentle-journaling-companion/' | relative_url }}" class="gjc-hp-secondary">
-    Free and private. No sign up needed.
-  </a>
-  <div class="gjc-hp-deco" aria-hidden="true">✦</div>
+  <div class="jw-paths">
+    <a class="jw-path" href="#companion">
+      <span class="jw-path-num">one</span>
+      <span>
+        <h3>My mind is loud</h3>
+        <p>One soft prompt, sized to the energy you actually have.</p>
+      </span>
+      <span class="jw-path-dest">Writing Companion</span>
+    </a>
+    <a class="jw-path" href="{{ site.baseurl }}/start-where-you-are/">
+      <span class="jw-path-num">two</span>
+      <span>
+        <h3>I do not know how to begin</h3>
+        <p>Start Where You Are. Permission to begin messy.</p>
+      </span>
+      <span class="jw-path-dest">Read</span>
+    </a>
+    <a class="jw-path" href="{{ site.baseurl }}/daily-grounding-practices/">
+      <span class="jw-path-num">three</span>
+      <span>
+        <h3>I need to settle first</h3>
+        <p>Daily Grounding Practices. Regulate first, write second, or not at all.</p>
+      </span>
+      <span class="jw-path-dest">Read</span>
+    </a>
+    <a class="jw-path" href="{{ site.baseurl }}/categories/#science">
+      <span class="jw-path-num">four</span>
+      <span>
+        <h3>I want to know if this works</h3>
+        <p>The research, read carefully and without hype.</p>
+      </span>
+      <span class="jw-path-dest">Science posts</span>
+    </a>
+  </div>
+</section>
+
+<!-- Gentle Journaling Companion
+================================================== -->
+<section class="jw-section" aria-label="Gentle Journaling Companion">
+  <div class="jw-companion" id="companion">
+    <div>
+      <div class="jw-section-head">
+        <p class="jw-kicker">a small tool, kept from the old site</p>
+        <h2>Gentle Journaling Companion</h2>
+        <p class="jw-section-sub">For the moments when your mind is loud but you still want to check in with yourself. Tell it how you are feeling and how much energy you have. It works in as little as one or two lines. Free and private, no sign up.</p>
+      </div>
+
+      <p class="jw-companion-label" id="jw-feeling-label">How are you feeling?</p>
+      <div class="jw-chip-row" role="group" aria-labelledby="jw-feeling-label">
+        <button type="button" class="jw-chip" data-jw-feeling="anxious" aria-pressed="true">Anxious</button>
+        <button type="button" class="jw-chip" data-jw-feeling="tired" aria-pressed="false">Tired</button>
+        <button type="button" class="jw-chip" data-jw-feeling="sad" aria-pressed="false">Sad</button>
+        <button type="button" class="jw-chip" data-jw-feeling="stuck" aria-pressed="false">Stuck</button>
+        <button type="button" class="jw-chip" data-jw-feeling="okay" aria-pressed="false">Mostly okay</button>
+      </div>
+
+      <p class="jw-companion-label" id="jw-energy-label">How much energy do you have?</p>
+      <div class="jw-chip-row" role="group" aria-labelledby="jw-energy-label">
+        <button type="button" class="jw-chip" data-jw-energy="little" aria-pressed="true">Very little</button>
+        <button type="button" class="jw-chip" data-jw-energy="some" aria-pressed="false">Some</button>
+        <button type="button" class="jw-chip" data-jw-energy="more" aria-pressed="false">A little more today</button>
+      </div>
+
+      <div class="jw-companion-actions">
+        <button type="button" class="jw-btn jw-btn-primary jw-btn-small" id="jw-another-prompt">Give me another prompt</button>
+        <a class="jw-companion-full-link" href="{{ site.baseurl }}/gentle-journaling-companion/">Open the full Companion</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="jw-prompt-card" aria-live="polite">
+        <p class="jw-prompt-kicker">for right now</p>
+        <p class="jw-prompt-question" id="jw-prompt-question">What is the loudest thought right now, written exactly as it sounds? Then write one quieter sentence underneath it.</p>
+        <p class="jw-prompt-ritual"><strong>Before you write:</strong> <span id="jw-prompt-ritual">Put both feet flat on the floor. Press down gently and notice the pressure for three slow breaths.</span></p>
+        <p class="jw-prompt-reminder"><strong>Go slowly:</strong> <span id="jw-prompt-reminder">You are not solving the whole thing tonight. One honest line counts.</span></p>
+      </div>
+
+      <label class="jw-write-label" for="jw-write-box">Write here, if you like</label>
+      <textarea class="jw-write-box" id="jw-write-box" placeholder="One honest line is enough."></textarea>
+      <div class="jw-write-tools">
+        <span class="jw-timer" id="jw-timer" aria-label="Timer">2:00</span>
+        <button type="button" class="jw-btn jw-btn-outline jw-btn-small" id="jw-timer-btn">Start two minutes</button>
+        <button type="button" class="jw-btn jw-btn-outline jw-btn-small" id="jw-download-btn">Download this entry</button>
+        <button type="button" class="jw-btn jw-btn-outline jw-btn-small" id="jw-clear-btn">Clear</button>
+      </div>
+      <p class="jw-write-note"><span id="jw-word-count">0 words</span>. Writing stays in this tab unless you download it.</p>
+    </div>
+  </div>
 </section>
 
 <!-- Featured
 ================================================== -->
-<section class="featured-posts">
-  <div class="section-title">
-    <h2><span>Featured</span></h2>
+<section class="jw-section" aria-label="Featured stories">
+  <div class="jw-section-head">
+    <p class="jw-kicker">kept close</p>
+    <h2>Featured</h2>
+    <p class="jw-section-sub">Three pieces readers return to, for loud days, unsettled days, and slow ones.</p>
   </div>
-  <div class="row justify-content-center">
+  <div class="jw-featured-grid">
     {% assign first_featured = true %}
+    {% assign featured_count = 0 %}
     {% for post in site.posts %}
-      {% if post.featured == true %}
-        {% include featuredbox.html wide=first_featured %}
+      {% if post.featured == true and featured_count < 3 %}
+        {% include featuredbox.html first=first_featured %}
         {% assign first_featured = false %}
+        {% assign featured_count = featured_count | plus: 1 %}
       {% endif %}
     {% endfor %}
   </div>
@@ -172,24 +144,489 @@ layout: default
 
 {% endif %}
 
-<!-- Posts Index
+<!-- All stories
 ================================================== -->
-<section class="recent-posts">
-  <div class="section-title">
-    <h2><span>All Stories</span></h2>
+<section class="jw-section" id="stories" aria-label="All stories">
+  {% if paginator.page > 1 %}
+  <div class="jw-section-head">
+    <p class="jw-kicker">the notebook, newest first</p>
+    <h2>All stories</h2>
+    <p class="jw-section-sub">Page {{ paginator.page }} of {{ paginator.total_pages }}. Essays, prompts, and the occasional research thread.</p>
   </div>
-  <div class="row listrecent">
+  {% else %}
+  <div class="jw-section-head">
+    <p class="jw-kicker">the notebook, newest first</p>
+    <h2>All stories</h2>
+    <p class="jw-section-sub">Essays, prompts, and the occasional research thread. Two new posts a month, one science and one practice, when they are ready.</p>
+  </div>
+  <div class="jw-filter-row" aria-label="Browse by category">
+    <a class="jw-chip is-active" href="{{ site.baseurl }}/#stories">Everything</a>
+    <a class="jw-chip" href="{{ site.baseurl }}/categories/#practice">Practice</a>
+    <a class="jw-chip" href="{{ site.baseurl }}/categories/#science">Science</a>
+    <a class="jw-chip" href="{{ site.baseurl }}/categories/#prompts">Prompts</a>
+    <a class="jw-chip" href="{{ site.baseurl }}/categories/#mental-health">Mental health</a>
+    <a class="jw-chip" href="{{ site.baseurl }}/categories/#wellbeing">Wellbeing</a>
+  </div>
+  <p class="jw-stories-note">Showing the newest stories. The full archive, all of it, lives <a href="{{ site.baseurl }}/archive/">on the archive page</a>.</p>
+  {% endif %}
+
+  <div class="jw-stories">
     {% for post in paginator.posts %}
       {% include postbox.html %}
     {% endfor %}
   </div>
+
+  {% include pagination.html %}
 </section>
 
-<!-- Pagination
+{% if page.url == "/" %}
+
+<!-- Explore + Zen Garden
 ================================================== -->
-<div class="bottompagination">
-  <div class="pointerup"><span class="pointerup-symbol">^</span></div>
-  <span class="navigation" role="navigation">
-    {% include pagination.html %}
-  </span>
-</div>
+<section class="jw-section" aria-label="Explore the archive and Zen Garden">
+  <div class="jw-explore-zen">
+    <div id="explore" style="scroll-margin-top:110px;">
+      <div class="jw-section-head">
+        <p class="jw-kicker">wander a little</p>
+        <h2>Explore the archive</h2>
+        <p class="jw-section-sub">Every topic from the site, kept. Tap one to browse those stories.</p>
+      </div>
+      <div class="jw-tag-cloud">
+        {% capture taglist %}{% for tag in site.tags %}{{ tag[1].size | plus: 1000 }}|{{ tag[0] }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
+        {% assign sorted_tags = taglist | split: "," | sort | reverse %}
+        {% for entry in sorted_tags %}
+          {% assign parts = entry | split: "|" %}
+          {% assign tag_count = parts[0] | minus: 1000 %}
+          {% assign tag_name = parts[1] %}
+          <a href="{{ site.baseurl }}/tags/#{{ tag_name | replace: ' ', '-' | downcase }}">{{ tag_name }}<span class="jw-tag-count">{{ tag_count }}</span></a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div id="garden" style="scroll-margin-top:110px;">
+      <div class="jw-section-head">
+        <p class="jw-kicker">still water</p>
+        <h2>Zen Garden</h2>
+        <p class="jw-section-sub">Drag slowly to rake the sand. There is nothing to finish here.</p>
+      </div>
+      <canvas class="jw-zen-canvas" id="jw-zen-canvas" width="520" height="280" aria-label="A small zen garden. Drag to rake the sand."></canvas>
+      <div class="jw-zen-tools">
+        <button type="button" class="jw-btn jw-btn-outline jw-btn-small" id="jw-zen-smooth">Smooth the sand</button>
+        <button type="button" class="jw-btn jw-btn-outline jw-btn-small" id="jw-zen-stone">Place a stone</button>
+        <a class="jw-zen-full-link" href="{{ site.baseurl }}/zen-garden/">Open the full garden</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About
+================================================== -->
+<section class="jw-section" aria-label="About this place">
+  <div class="jw-about" id="about">
+    <div class="jw-note-card">
+      <p class="jw-note-date">a note before you go</p>
+      <p class="jw-note-text">You do not have to write well here. You do not have to write much. A few honest lines, and then close the notebook.</p>
+      <span class="jw-signature">Willow</span>
+    </div>
+    <div class="jw-about-body">
+      <div class="jw-section-head">
+        <p class="jw-kicker">about this place</p>
+        <h2>Pens, pages, repetition.</h2>
+      </div>
+      <p>Journal for Wellbeing is a quiet corner about putting things on paper: honestly, regularly, imperfectly. Not a system. Just a practice of pausing long enough to notice what is actually here.</p>
+      <p>A few honest lines have kept me more with myself: through fatigue, health noise, anxiety loops, and the impulse to turn everything into a productivity project. This site gathers what has been quietly useful, in case it helps you return to your own page.</p>
+      <p>It is mostly one person, and the voice is more fellow journaler than expert. No coaching funnel, no ten-times promise. The writing here is under the pen name Willow Pages.</p>
+      <span class="jw-signature">Willow</span>
+      <div class="jw-start-list">
+        <a href="{{ site.baseurl }}/start-where-you-are/"><span class="jw-start-title">Start Where You Are</span><span class="jw-start-desc">permission to begin messy</span></a>
+        <a href="{{ site.baseurl }}/a-few-lines-a-day/"><span class="jw-start-title">A Few Lines a Day</span><span class="jw-start-desc">keep entries tiny and consistent</span></a>
+        <a href="{{ site.baseurl }}/journaling-ritual/"><span class="jw-start-title">The Journaling Ritual</span><span class="jw-start-desc">a minimal container, if routine helps</span></a>
+        <a href="{{ site.baseurl }}/about/"><span class="jw-start-title">About and transparency</span><span class="jw-start-desc">affiliate links, analytics, and how this site is made</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endif %}
+
+{% if page.url == "/" %}
+<script>
+(function () {
+  'use strict';
+
+  /* Hero date line */
+  var dateEl = document.getElementById('jw-hero-date');
+  if (dateEl) {
+    var now = new Date();
+    var label = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    dateEl.textContent = label + ', on this page';
+  }
+
+  /* Gentle Journaling Companion (homepage) */
+  var PROMPTS = {
+    anxious: {
+      little: {
+        prompts: [
+          'What is the loudest thought right now, written exactly as it sounds? Then write one quieter sentence underneath it.',
+          'Name the worry in one line. Under it, write what is actually true in this room, right now.'
+        ],
+        ritual: 'Put both feet flat on the floor. Press down gently and notice the pressure for three slow breaths.',
+        reminder: 'You are not solving the whole thing tonight. One honest line counts.'
+      },
+      some: {
+        prompts: [
+          'Write the anxious loop out in full, no tidying. Then circle the one part that is actually yours to carry today.',
+          'What would you say to a friend whose mind sounded like yours does right now? Write it to yourself, word for word.'
+        ],
+        ritual: 'Hold something warm or cool in both hands for a minute. Notice temperature before you write.',
+        reminder: 'Feelings are information, not instructions. You can hear them without obeying them.'
+      },
+      more: {
+        prompts: [
+          'Give the worry a full page: what it fears, what it wants, what it is trying to protect. Then answer it like a kind older sister.',
+          'Write two columns: what I know, and what I am imagining. Let the second column be as dramatic as it wants.'
+        ],
+        ritual: 'Stand up, roll your shoulders, shake out your hands. Sit back down and begin.',
+        reminder: 'Energy is not a deadline. Spend a little, keep the rest.'
+      }
+    },
+    tired: {
+      little: {
+        prompts: [
+          'What is one thing your body has been asking for that you keep postponing? Write it down like a note on the fridge.',
+          'Finish this sentence three ways: Right now, enough would look like...'
+        ],
+        ritual: 'Close your eyes for thirty seconds. Let your shoulders drop on the exhale.',
+        reminder: 'Rest is not a reward for finishing. It is part of the work.'
+      },
+      some: {
+        prompts: [
+          'Where did today actually go? List it plainly, no judgement, then mark one moment that was yours.',
+          'Write a short letter to tomorrow-you: what to carry, and what to leave on today.'
+        ],
+        ritual: 'Drink a full glass of water slowly before you pick up the pen.',
+        reminder: 'Tired writing still counts. Short and true beats long and polished.'
+      },
+      more: {
+        prompts: [
+          'What has been quietly draining you that you have been calling normal? Write about it honestly for five minutes.',
+          'Describe your ideal slow evening in detail, then pick one small piece of it for tonight.'
+        ],
+        ritual: 'Dim one light or open one window. Change the room a little before you write.',
+        reminder: 'You do not have to earn the evening. It is already yours.'
+      }
+    },
+    sad: {
+      little: {
+        prompts: [
+          'What feels heavy today, in the plainest words you have? One or two lines is plenty.',
+          'Write down one small kind thing that happened recently, even if it did not fix anything.'
+        ],
+        ritual: 'Place a hand on your chest and breathe slowly: four counts in, six counts out, three times.',
+        reminder: 'Sadness is allowed to just be here. You do not have to write your way out of it.'
+      },
+      some: {
+        prompts: [
+          'Write to the part of you that is hurting, the way you would write to someone you love who is having a hard season.',
+          'What do you miss right now? Let yourself name it without arguing with it.'
+        ],
+        ritual: 'Make something warm to hold. Tea, soup, a mug of water. Hold it while you think.',
+        reminder: 'Grief and gratitude can share a page. Neither cancels the other.'
+      },
+      more: {
+        prompts: [
+          'Tell the story of this hard stretch so far, gently, like a chapter you are still inside. What has carried you?',
+          'Write about a time you came through something hard. What did that version of you know that you need today?'
+        ],
+        ritual: 'Step outside or to a window for one minute of sky before you begin.',
+        reminder: 'You have survived every hard day so far. That is not nothing.'
+      }
+    },
+    stuck: {
+      little: {
+        prompts: [
+          'What is the smallest next step, so small it feels almost silly? Write it down and stop there if you need to.',
+          'Finish this line: If I were not afraid of doing it badly, I would...'
+        ],
+        ritual: 'Clear one small surface, just the corner where you write. Then sit down.',
+        reminder: 'Stuck is a season, not a character trait. Small moves count.'
+      },
+      some: {
+        prompts: [
+          'Write the decision or problem at the top of the page. Under it, list what you know, what you do not know, and what you are assuming.',
+          'What would this look like if it were easy? Write the easy version first, then adjust.'
+        ],
+        ritual: 'Set a timer for two minutes and write without stopping, even if it is nonsense. Momentum first.',
+        reminder: 'You do not need the whole map. The next honest step is enough.'
+      },
+      more: {
+        prompts: [
+          'Give yourself a full page to argue both sides, then write what your gut said before your brain got involved.',
+          'Write a letter from yourself one year from now, looking back at this stuck place with kindness. What does she know?'
+        ],
+        ritual: 'Walk to the end of the street or around the room once. Let the body move the thought.',
+        reminder: 'Clarity often follows action, not the other way around.'
+      }
+    },
+    okay: {
+      little: {
+        prompts: [
+          'What is quietly going right that you have not stopped to notice? Name three small things.',
+          'Write one line you want to remember from today.'
+        ],
+        ritual: 'Take three slow breaths and let the exhale be longer than the inhale.',
+        reminder: 'Okay is worth writing down too. Future you will be glad you did.'
+      },
+      some: {
+        prompts: [
+          'What are you looking forward to, even a little? Write about it like it is already on the calendar.',
+          'Who or what has been good for you lately? Write a few lines of thanks, sent or unsent.'
+        ],
+        ritual: 'Put on a song you love and write until it ends.',
+        reminder: 'Good days are data too. Notice what made this one work.'
+      },
+      more: {
+        prompts: [
+          'Write about a version of your life that feels like yours. What is one piece of it you can touch this week?',
+          'What have you learned about yourself this season? Write it down before it fades.'
+        ],
+        ritual: 'Open a window, stretch tall, then sit and write while the energy is here.',
+        reminder: 'Let the good energy be spent on something that matters to you.'
+      }
+    }
+  };
+
+  var state = { feeling: 'anxious', energy: 'little', index: 0 };
+  var qEl = document.getElementById('jw-prompt-question');
+  var ritualEl = document.getElementById('jw-prompt-ritual');
+  var reminderEl = document.getElementById('jw-prompt-reminder');
+
+  function renderPrompt() {
+    var entry = PROMPTS[state.feeling][state.energy];
+    if (!entry || !qEl) return;
+    qEl.textContent = entry.prompts[state.index % entry.prompts.length];
+    ritualEl.textContent = entry.ritual;
+    reminderEl.textContent = entry.reminder;
+  }
+
+  function wireChips(attr, key) {
+    var chips = document.querySelectorAll('[data-jw-' + attr + ']');
+    Array.prototype.forEach.call(chips, function (chip) {
+      chip.addEventListener('click', function () {
+        Array.prototype.forEach.call(chips, function (c) { c.setAttribute('aria-pressed', 'false'); });
+        chip.setAttribute('aria-pressed', 'true');
+        state[key] = chip.getAttribute('data-jw-' + attr);
+        state.index = 0;
+        renderPrompt();
+      });
+    });
+  }
+  wireChips('feeling', 'feeling');
+  wireChips('energy', 'energy');
+
+  var anotherBtn = document.getElementById('jw-another-prompt');
+  if (anotherBtn) {
+    anotherBtn.addEventListener('click', function () {
+      state.index += 1;
+      renderPrompt();
+    });
+  }
+
+  /* Writing box: word count, timer, download, clear */
+  var box = document.getElementById('jw-write-box');
+  var countEl = document.getElementById('jw-word-count');
+  function updateCount() {
+    if (!box || !countEl) return;
+    var words = box.value.trim() ? box.value.trim().split(/\s+/).length : 0;
+    countEl.textContent = words + (words === 1 ? ' word' : ' words');
+  }
+  if (box) box.addEventListener('input', updateCount);
+
+  var timerEl = document.getElementById('jw-timer');
+  var timerBtn = document.getElementById('jw-timer-btn');
+  var secondsLeft = 120;
+  var timerId = null;
+  function showTimer() {
+    if (!timerEl) return;
+    var m = Math.floor(secondsLeft / 60);
+    var s = secondsLeft % 60;
+    timerEl.textContent = m + ':' + (s < 10 ? '0' : '') + s;
+  }
+  if (timerBtn) {
+    timerBtn.addEventListener('click', function () {
+      if (timerId) {
+        clearInterval(timerId);
+        timerId = null;
+        timerBtn.textContent = 'Keep going';
+        return;
+      }
+      if (secondsLeft <= 0) secondsLeft = 120;
+      timerBtn.textContent = 'Pause';
+      timerId = setInterval(function () {
+        secondsLeft -= 1;
+        showTimer();
+        if (secondsLeft <= 0) {
+          clearInterval(timerId);
+          timerId = null;
+          timerBtn.textContent = 'Start two minutes';
+        }
+      }, 1000);
+    });
+  }
+  showTimer();
+
+  var downloadBtn = document.getElementById('jw-download-btn');
+  if (downloadBtn && box) {
+    downloadBtn.addEventListener('click', function () {
+      var today = new Date();
+      var stamp = today.getFullYear() + '-' +
+        String(today.getMonth() + 1).padStart(2, '0') + '-' +
+        String(today.getDate()).padStart(2, '0');
+      var text = 'Journal entry, ' + stamp + '\n\n' +
+        (qEl ? qEl.textContent + '\n\n' : '') +
+        box.value + '\n';
+      var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'journal-entry-' + stamp + '.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    });
+  }
+
+  var clearBtn = document.getElementById('jw-clear-btn');
+  if (clearBtn && box) {
+    clearBtn.addEventListener('click', function () {
+      if (!box.value.trim() || window.confirm('Clear this entry? It only lives in this tab.')) {
+        box.value = '';
+        updateCount();
+        box.focus();
+      }
+    });
+  }
+
+  /* Zen Garden (homepage) */
+  var canvas = document.getElementById('jw-zen-canvas');
+  if (canvas && canvas.getContext) {
+    var ctx = canvas.getContext('2d');
+    var stones = [];
+    var strokes = [];
+    var current = null;
+
+    function sizeCanvas() {
+      var rect = canvas.getBoundingClientRect();
+      var dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(280 * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      draw();
+    }
+
+    function draw() {
+      var w = canvas.getBoundingClientRect().width;
+      var h = 280;
+      ctx.fillStyle = '#e9dfca';
+      ctx.fillRect(0, 0, w, h);
+      ctx.strokeStyle = 'rgba(150, 128, 92, 0.22)';
+      ctx.lineWidth = 1.5;
+      for (var y = 18; y < h; y += 26) {
+        ctx.beginPath();
+        for (var x = 0; x <= w; x += 8) {
+          var yy = y + Math.sin(x / 46) * 3;
+          if (x === 0) ctx.moveTo(x, yy); else ctx.lineTo(x, yy);
+        }
+        ctx.stroke();
+      }
+      ctx.strokeStyle = 'rgba(122, 102, 72, 0.38)';
+      ctx.lineWidth = 2;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      strokes.forEach(function (stroke) {
+        [-7, 0, 7].forEach(function (off) {
+          ctx.beginPath();
+          stroke.forEach(function (p, i) {
+            var px = p.x + off * 0.7;
+            var py = p.y + off * 0.7;
+            if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+          });
+          ctx.stroke();
+        });
+      });
+      stones.forEach(function (stone) {
+        ctx.save();
+        ctx.translate(stone.x, stone.y);
+        ctx.rotate(stone.rot);
+        ctx.fillStyle = 'rgba(90, 80, 64, 0.25)';
+        ctx.beginPath();
+        ctx.ellipse(3, 5, stone.rx, stone.ry, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#8d8578';
+        ctx.beginPath();
+        ctx.ellipse(0, 0, stone.rx, stone.ry, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = 'rgba(255, 253, 248, 0.35)';
+        ctx.beginPath();
+        ctx.ellipse(-stone.rx * 0.3, -stone.ry * 0.35, stone.rx * 0.45, stone.ry * 0.4, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+    }
+
+    function pos(evt) {
+      var rect = canvas.getBoundingClientRect();
+      return { x: evt.clientX - rect.left, y: evt.clientY - rect.top };
+    }
+
+    canvas.addEventListener('pointerdown', function (evt) {
+      current = [pos(evt)];
+      strokes.push(current);
+      if (canvas.setPointerCapture) {
+        try { canvas.setPointerCapture(evt.pointerId); } catch (e) {}
+      }
+      draw();
+    });
+    canvas.addEventListener('pointermove', function (evt) {
+      if (!current) return;
+      current.push(pos(evt));
+      draw();
+    });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (name) {
+      canvas.addEventListener(name, function () { current = null; });
+    });
+
+    var smoothBtn = document.getElementById('jw-zen-smooth');
+    if (smoothBtn) {
+      smoothBtn.addEventListener('click', function () {
+        strokes = [];
+        stones = [];
+        draw();
+      });
+    }
+    var stoneBtn = document.getElementById('jw-zen-stone');
+    if (stoneBtn) {
+      stoneBtn.addEventListener('click', function () {
+        var rect = canvas.getBoundingClientRect();
+        stones.push({
+          x: 50 + Math.random() * Math.max(60, rect.width - 100),
+          y: 46 + Math.random() * 188,
+          rx: 26 + Math.random() * 18,
+          ry: 18 + Math.random() * 12,
+          rot: (Math.random() - 0.5) * 0.7
+        });
+        draw();
+      });
+    }
+
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(sizeCanvas, 150);
+    });
+    sizeCanvas();
+  }
+})();
+</script>
+{% endif %}

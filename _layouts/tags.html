@@ -3,18 +3,17 @@ title: "Tags"
 layout: default
 ---
 
-<section class="recent-posts">
-  <div class="section-title">
-    <h1><span>Posts by Tag</span></h1>
+<section>
+  <div class="jw-archive-head">
+    <p class="jw-kicker">wander a little</p>
+    <h1>Posts by Tag</h1>
+    <p class="jw-section-sub">Every topic on the site, kept. Pick one and follow the thread.</p>
   </div>
 
-  <div class="row listrecent">
-    {% assign sorted_tags = site.tags | sort %}
-    {% for tag in sorted_tags %}
-      <div class="section-title col-md-12 mt-4">
-        <h2 id="{{ tag[0] | replace: ' ', '-' | downcase }}" class="text-capitalize">{{ tag[0] }}</h2>
-      </div>
-
+  {% assign sorted_tags = site.tags | sort %}
+  {% for tag in sorted_tags %}
+    <h2 id="{{ tag[0] | replace: ' ', '-' | downcase }}" class="jw-group-heading">{{ tag[0] }}<span class="jw-group-count">{{ tag[1].size }} {% if tag[1].size == 1 %}story{% else %}stories{% endif %}</span></h2>
+    <div class="jw-stories">
       {% assign pages_list = tag[1] %}
       {% for post in pages_list %}
         {% if post.title %}
@@ -22,6 +21,6 @@ layout: default
         {% endif %}
       {% endfor %}
       {% assign pages_list = nil %}
-    {% endfor %}
-  </div>
+    </div>
+  {% endfor %}
 </section>

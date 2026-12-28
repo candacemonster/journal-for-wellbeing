@@ -8,15 +8,15 @@ permalink: /gentle-journaling-companion/
 <style>
   /* ── Gentle Journaling Companion – scoped styles ───────────────────────── */
   #gjc-tool {
-    --gjc-bg: #faf7f3;
+    --gjc-bg: #f6f1e7;
     --gjc-card-bg: #ffffff;
-    --gjc-accent: #9f7aea;
-    --gjc-accent-soft: #e9ddff;
-    --gjc-text: #2d1f33;
-    --gjc-muted: #6b5b7a;
-    --gjc-border: #e4d9f5;
-    --gjc-danger: #c53030;
-    --gjc-success: #276749;
+    --gjc-accent: #52634c;
+    --gjc-accent-soft: #e3e8dc;
+    --gjc-text: #33302a;
+    --gjc-muted: #6b655a;
+    --gjc-border: #ddd2bf;
+    --gjc-danger: #a8542f;
+    --gjc-success: #3f5a3a;
     background: var(--gjc-bg);
     border-radius: 16px;
     padding: 28px 20px 40px;
@@ -35,8 +35,8 @@ permalink: /gentle-journaling-companion/
   .gjc-streak-label { font-size: 0.8rem; font-weight: 600; color: var(--gjc-muted); text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
   .gjc-streak-days { display: flex; gap: 5px; }
   .gjc-day-dot { display: flex; flex-direction: column; align-items: center; gap: 3px; }
-  .gjc-day-dot span:first-child { font-size: 0.68rem; color: #b09bcf; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
-  .gjc-day-circle { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--gjc-border); background: #f8f5ff; display: flex; align-items: center; justify-content: center; font-size: 10px; }
+  .gjc-day-dot span:first-child { font-size: 0.68rem; color: #8fa383; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+  .gjc-day-circle { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--gjc-border); background: #f6f1e7; display: flex; align-items: center; justify-content: center; font-size: 10px; }
   .gjc-day-circle.gjc-day-active { background: var(--gjc-accent); border-color: var(--gjc-accent); color: #fff; }
   .gjc-day-circle.gjc-day-today { border-color: var(--gjc-accent); }
   .gjc-streak-count { font-size: 0.82rem; color: var(--gjc-accent); font-weight: 600; margin-left: 4px; white-space: nowrap; }
@@ -51,7 +51,7 @@ permalink: /gentle-journaling-companion/
   /* Form */
   #gjc-tool label.gjc-label { display: block; font-size: 0.88rem; font-weight: 500; margin-bottom: 5px; color: var(--gjc-text); }
   #gjc-tool select.gjc-select { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--gjc-border); font-size: 0.9rem; background: #fff; color: var(--gjc-text); outline: none; -webkit-appearance: none; appearance: none; }
-  #gjc-tool select.gjc-select:focus { border-color: var(--gjc-accent); box-shadow: 0 0 0 2px rgba(159,122,234,0.22); }
+  #gjc-tool select.gjc-select:focus { border-color: var(--gjc-accent); box-shadow: 0 0 0 2px rgba(82,99,76,0.22); }
   #gjc-tool .gjc-field-group { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 8px; }
   @media (max-width: 700px) { #gjc-tool .gjc-field-group { grid-template-columns: 1fr; } }
 
@@ -60,26 +60,26 @@ permalink: /gentle-journaling-companion/
   #gjc-tool .gjc-btn { border: none; border-radius: 999px; padding: 8px 18px; font-size: 0.88rem; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: opacity 0.15s, background 0.15s; font-family: inherit; }
   #gjc-tool .gjc-btn-primary { background: var(--gjc-accent); color: #fff; }
   #gjc-tool .gjc-btn-primary:hover { opacity: 0.88; }
-  #gjc-tool .gjc-btn-secondary { background: #f3ecff; color: var(--gjc-accent); }
+  #gjc-tool .gjc-btn-secondary { background: #efe7d8; color: var(--gjc-accent); }
   #gjc-tool .gjc-btn-secondary:hover { opacity: 0.88; }
   #gjc-tool .gjc-btn-ghost { background: transparent; color: var(--gjc-muted); }
-  #gjc-tool .gjc-btn-ghost:hover { background: #f8f4ff; }
-  #gjc-tool .gjc-btn-save { background: #68d391; color: #1a4731; }
-  #gjc-tool .gjc-btn-save:hover { background: #48bb78; }
+  #gjc-tool .gjc-btn-ghost:hover { background: #f6f1e7; }
+  #gjc-tool .gjc-btn-save { background: #a8bfa0; color: #33402e; }
+  #gjc-tool .gjc-btn-save:hover { background: #7d8f74; }
   #gjc-tool .gjc-btn:disabled { opacity: 0.45; cursor: default; }
 
   /* Affirmation */
-  #gjc-affirmation { background: #faf5ff; border-left: 3px solid var(--gjc-accent); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; color: var(--gjc-muted); font-style: italic; margin-bottom: 14px; display: none; }
+  #gjc-affirmation { background: #f6f1e7; border-left: 3px solid var(--gjc-accent); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; color: var(--gjc-muted); font-style: italic; margin-bottom: 14px; display: none; }
 
   /* Output */
   #gjc-tool .gjc-output-section { margin-top: 6px; }
   #gjc-tool .gjc-output-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gjc-muted); margin-bottom: 3px; font-weight: 700; }
   #gjc-tool .gjc-output-text { font-size: 1rem; color: var(--gjc-text); }
   #gjc-tool .gjc-output-sub { font-size: 0.83rem; color: var(--gjc-muted); margin-top: 3px; }
-  #gjc-tool .gjc-divider { margin: 14px 0; border: none; border-top: 1px dashed #e1d3f6; }
+  #gjc-tool .gjc-divider { margin: 14px 0; border: none; border-top: 1px dashed #d9e2d2; }
 
   /* Timer */
-  #gjc-timer-area { display: none; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px; background: #f8f4ff; border-radius: 10px; margin-bottom: 12px; }
+  #gjc-timer-area { display: none; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px; background: #f6f1e7; border-radius: 10px; margin-bottom: 12px; }
   #gjc-timer-area.gjc-visible { display: flex; }
   .gjc-timer-label { font-size: 0.8rem; color: var(--gjc-muted); font-weight: 600; white-space: nowrap; }
   .gjc-timer-btns { display: flex; gap: 5px; }
@@ -88,18 +88,18 @@ permalink: /gentle-journaling-companion/
   #gjc-timer-display { font-size: 1.1rem; font-weight: 700; color: var(--gjc-accent); min-width: 42px; text-align: center; font-variant-numeric: tabular-nums; }
   #gjc-timer-start-btn { border: none; background: var(--gjc-accent); color: #fff; border-radius: 20px; padding: 4px 12px; font-size: 0.8rem; cursor: pointer; font-family: inherit; white-space: nowrap; }
   #gjc-timer-start-btn:hover { opacity: 0.85; }
-  #gjc-timer-start-btn.gjc-running { background: #fc8181; }
+  #gjc-timer-start-btn.gjc-running { background: #d9a08f; }
 
   /* Writing area */
   #gjc-writing-area { display: none; margin-top: 10px; }
   #gjc-writing-area.gjc-visible { display: block; }
-  #gjc-response-textarea { width: 100%; min-height: 130px; border: 1px solid var(--gjc-border); border-radius: 12px; padding: 12px 14px; font-size: 0.95rem; color: var(--gjc-text); background: #fdfbff; font-family: 'Lora', Georgia, serif; resize: vertical; outline: none; line-height: 1.65; box-sizing: border-box; transition: border-color 0.15s; }
-  #gjc-response-textarea:focus { border-color: var(--gjc-accent); box-shadow: 0 0 0 2px rgba(159,122,234,0.15); }
-  #gjc-response-textarea::placeholder { color: #c4b5fd; font-style: italic; }
-  #gjc-char-count { font-size: 0.75rem; color: #c4b5fd; text-align: right; margin-top: 4px; }
+  #gjc-response-textarea { width: 100%; min-height: 130px; border: 1px solid var(--gjc-border); border-radius: 12px; padding: 12px 14px; font-size: 0.95rem; color: var(--gjc-text); background: #fffdf8; font-family: 'Lora', Georgia, serif; resize: vertical; outline: none; line-height: 1.65; box-sizing: border-box; transition: border-color 0.15s; }
+  #gjc-response-textarea:focus { border-color: var(--gjc-accent); box-shadow: 0 0 0 2px rgba(82,99,76,0.15); }
+  #gjc-response-textarea::placeholder { color: #c9a0a0; font-style: italic; }
+  #gjc-char-count { font-size: 0.75rem; color: #c9a0a0; text-align: right; margin-top: 4px; }
 
   /* Chip */
-  #gjc-tool .gjc-chip { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--gjc-border); font-size: 0.75rem; color: var(--gjc-muted); background: #f8f5ff; }
+  #gjc-tool .gjc-chip { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--gjc-border); font-size: 0.75rem; color: var(--gjc-muted); background: #f6f1e7; }
 
   /* Status */
   #gjc-tool .gjc-status { font-size: 0.82rem; color: var(--gjc-muted); margin-top: 8px; min-height: 1.2em; }
@@ -107,32 +107,32 @@ permalink: /gentle-journaling-companion/
   #gjc-tool .gjc-status.success { color: var(--gjc-success); }
 
   /* Saved entries */
-  .gjc-saved-entry { border: 1px solid var(--gjc-border); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; background: #fdfbff; }
+  .gjc-saved-entry { border: 1px solid var(--gjc-border); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; background: #fffdf8; }
   .gjc-saved-entry:last-child { margin-bottom: 0; }
   .gjc-saved-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
-  .gjc-saved-tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gjc-accent); background: #f0e6ff; padding: 2px 8px; border-radius: 999px; }
-  .gjc-saved-time { font-size: 0.75rem; color: #b09bcf; margin-left: auto; }
+  .gjc-saved-tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gjc-accent); background: #e3e8dc; padding: 2px 8px; border-radius: 999px; }
+  .gjc-saved-time { font-size: 0.75rem; color: #8fa383; margin-left: auto; }
   .gjc-saved-prompt-text { font-size: 0.82rem; color: var(--gjc-muted); font-style: italic; margin-bottom: 5px; }
   .gjc-saved-response { font-size: 0.9rem; color: var(--gjc-text); line-height: 1.6; white-space: pre-wrap; word-break: break-word; }
-  #gjc-saved-empty { font-size: 0.88rem; color: #b09bcf; font-style: italic; }
+  #gjc-saved-empty { font-size: 0.88rem; color: #8fa383; font-style: italic; }
 
   /* Recent */
   #gjc-tool .gjc-recent-list { list-style: none; padding-left: 0; margin: 6px 0 0; font-size: 0.85rem; color: var(--gjc-muted); }
   #gjc-tool .gjc-recent-list li { margin-bottom: 6px; }
-  #gjc-tool .gjc-recent-tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gjc-accent); background: #f5f0ff; padding: 2px 6px; border-radius: 999px; margin-right: 5px; }
-  #gjc-tool .gjc-disclaimer { font-size: 0.79rem; color: #b09bcf; margin-top: 10px; margin-bottom: 0; }
+  #gjc-tool .gjc-recent-tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gjc-accent); background: #efe7d8; padding: 2px 6px; border-radius: 999px; margin-right: 5px; }
+  #gjc-tool .gjc-disclaimer { font-size: 0.79rem; color: #8fa383; margin-top: 10px; margin-bottom: 0; }
   #gjc-tool a { color: var(--gjc-accent); text-decoration: none; }
   #gjc-tool a:hover { text-decoration: underline; }
   .gjc-toggle-btn { background: none; border: none; color: var(--gjc-accent); font-size: 0.83rem; font-weight: 600; cursor: pointer; padding: 0; font-family: inherit; display: flex; align-items: center; gap: 4px; }
   .gjc-toggle-btn:hover { text-decoration: underline; }
 
   /* Contrast fixes, 2026-11-29: darker small text, clearer today, legible disabled button */
-  .gjc-day-dot span:first-child { font-size: 0.78rem; color: #6b5b7a; }
-  #gjc-tool .gjc-disclaimer { font-size: 0.85rem; color: #6b5b7a; }
-  #gjc-char-count { color: #6b5b7a; }
-  .gjc-saved-time { color: #6b5b7a; }
-  #gjc-tool .gjc-btn:disabled { opacity: 0.85; color: #6b5b7a; cursor: default; }
-  .gjc-day-today { background: #f0e6ff; box-shadow: 0 0 0 2px #e9ddff; }
+  .gjc-day-dot span:first-child { font-size: 0.78rem; color: #6b655a; }
+  #gjc-tool .gjc-disclaimer { font-size: 0.85rem; color: #6b655a; }
+  #gjc-char-count { color: #6b655a; }
+  .gjc-saved-time { color: #6b655a; }
+  #gjc-tool .gjc-btn:disabled { opacity: 0.85; color: #6b655a; cursor: default; }
+  .gjc-day-today { background: #e3e8dc; box-shadow: 0 0 0 2px #e3e8dc; }
 </style>
 
 <div id="gjc-tool">
@@ -265,7 +265,7 @@ permalink: /gentle-journaling-companion/
         <div id="gjc-saved-list"></div>
         <div style="margin-top:10px;">
           <button class="gjc-btn gjc-btn-ghost" id="gjc-clear-saved-btn" style="font-size:0.8rem;padding:5px 12px;display:none;">
-            &#128465; Clear all saved entries
+            &#52634c; Clear all saved entries
           </button>
         </div>
       </div>
@@ -480,7 +480,7 @@ permalink: /gentle-journaling-companion/
           timerRunning              = false;
           timerStartBtn.textContent = "Done \u2713";
           timerStartBtn.classList.remove("gjc-running");
-          timerDisplay.style.color  = "#68d391";
+          timerDisplay.style.color  = "#a8bfa0";
         }
       }, 1000);
     }
@@ -534,7 +534,7 @@ permalink: /gentle-journaling-companion/
       var li = document.createElement("li");
       var d  = new Date(entry.timestamp);
       var ts = d.toLocaleString(undefined, {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
-      li.innerHTML = '<span class="gjc-recent-tag">'+moodLabel(entry.mood)+'</span><strong>'+goalLabel(entry.goal)+'</strong> &bull; '+energyLabel(entry.energy)+' <span style="color:#c4b5fd;">&bull; '+ts+'</span>';
+      li.innerHTML = '<span class="gjc-recent-tag">'+moodLabel(entry.mood)+'</span><strong>'+goalLabel(entry.goal)+'</strong> &bull; '+energyLabel(entry.energy)+' <span style="color:#c9a0a0;">&bull; '+ts+'</span>';
       recentList.appendChild(li);
     });
   }
@@ -561,13 +561,13 @@ permalink: /gentle-journaling-companion/
       div.innerHTML =
         '<div class="gjc-saved-meta">'+
           '<span class="gjc-saved-tag">'+moodLabel(entry.mood)+'</span>'+
-          '<span class="gjc-saved-tag" style="background:#e6f4ea;color:#276749;">'+goalLabel(entry.goal)+'</span>'+
+          '<span class="gjc-saved-tag" style="background:#e3e8dc;color:#3f5a3a;">'+goalLabel(entry.goal)+'</span>'+
           '<span class="gjc-saved-time">'+ts+'</span>'+
         '</div>'+
         '<div class="gjc-saved-prompt-text">\u201c'+escHtml(entry.promptText)+'\u201d</div>'+
         (entry.responseText
           ? '<div class="gjc-saved-response">'+escHtml(entry.responseText)+'</div>'
-          : '<div style="font-size:0.8rem;color:#c4b5fd;font-style:italic;">No written response saved.</div>');
+          : '<div style="font-size:0.8rem;color:#c9a0a0;font-style:italic;">No written response saved.</div>');
       savedList.appendChild(div);
     });
   }

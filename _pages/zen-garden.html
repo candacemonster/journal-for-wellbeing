@@ -8,23 +8,23 @@ permalink: /zen-garden/
 <style>
 /* â”€â”€ Still Water Zen Garden â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 #zg-tool {
-  --zg-sand:      #c9a870;
-  --zg-wood:      #7a5c2e;
-  --zg-wood-dark: #4e3a1e;
-  --zg-sage:      #5a7a4e;
-  --zg-sage-soft: #d9e6d2;
-  --zg-text:      #2e2416;
-  --zg-muted:     #6b5530;
-  --zg-border:    #c4a060;
-  --zg-card-bg:   #faf5ec;
-  --zg-accent:    #5a7a4e;
-  background: #faf5ec;
+  --zg-sand:      #e3d5b8;
+  --zg-wood:      #8a6f4d;
+  --zg-wood-dark: #5d4a33;
+  --zg-sage:      #52634c;
+  --zg-sage-soft: #e3e8dc;
+  --zg-text:      #33302a;
+  --zg-muted:     #6b655a;
+  --zg-border:    #ddd2bf;
+  --zg-card-bg:   #fffdf8;
+  --zg-accent:    #52634c;
+  background: #fffdf8;
   border-radius: 16px;
   padding: 28px 20px 44px;
   margin-bottom: 40px;
   color: var(--zg-text);
   line-height: 1.6;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Karla', -apple-system, sans-serif;
 }
 #zg-tool .zg-page { max-width: 920px; margin: 0 auto; }
 
@@ -52,7 +52,7 @@ permalink: /zen-garden/
 }
 .zg-btn {
   border: 1.5px solid var(--zg-border);
-  background: #fff8ee; color: var(--zg-muted);
+  background: #fffdf8; color: var(--zg-muted);
   border-radius: 8px; padding: 7px 13px;
   font-size: 0.82rem; font-weight: 600; cursor: pointer;
   display: inline-flex; align-items: center; gap: 5px;
@@ -60,10 +60,10 @@ permalink: /zen-garden/
   font-family: 'Lora', Georgia, serif; white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
 }
-.zg-btn:hover, .zg-btn:focus-visible { background: #f0e6cc; border-color: var(--zg-wood); outline: none; }
+.zg-btn:hover, .zg-btn:focus-visible { background: #efe7d8; border-color: var(--zg-wood); outline: none; }
 .zg-btn.active    { background: var(--zg-sage); color: #fff; border-color: var(--zg-sage); }
 .zg-btn.zg-ghost  { background: transparent; border-color: transparent; color: var(--zg-muted); }
-.zg-btn.zg-ghost:hover { background: #f0e6cc; border-color: var(--zg-border); }
+.zg-btn.zg-ghost:hover { background: #efe7d8; border-color: var(--zg-border); }
 
 /* â”€â”€ Canvas frame â”€â”€ */
 #zg-frame-outer { position: relative; }
@@ -71,7 +71,7 @@ permalink: /zen-garden/
   position: relative; border-radius: 6px;
   background:
     repeating-linear-gradient(90deg, rgba(0,0,0,0.04) 0px, rgba(0,0,0,0.04) 1px, transparent 1px, transparent 8px),
-    linear-gradient(160deg, #a07840 0%, #8B6420 40%, #6e4e18 100%);
+    linear-gradient(160deg, #a98a63 0%, #8a6f4d 40%, #6b5638 100%);
   padding: 14px;
   box-shadow: 0 18px 50px rgba(0,0,0,0.28), inset 0 1px 0 rgba(255,255,255,0.15);
 }
@@ -92,7 +92,7 @@ permalink: /zen-garden/
 #zg-breath-overlay {
   display: none; position: absolute;
   bottom: 26px; right: 26px; z-index: 10;
-  background: rgba(250,245,236,0.93); backdrop-filter: blur(4px);
+  background: rgba(255,253,248,0.93); backdrop-filter: blur(4px);
   border: 1.5px solid var(--zg-border); border-radius: 14px;
   padding: 16px 20px 14px; text-align: center; min-width: 156px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.18);
@@ -100,11 +100,11 @@ permalink: /zen-garden/
 }
 #zg-breath-overlay.visible { display: block; }
 #zg-breath-ring-wrap { width: 72px; height: 72px; margin: 0 auto 8px; display: flex; align-items: center; justify-content: center; }
-#zg-breath-ring { width: 40px; height: 40px; border-radius: 50%; background: radial-gradient(circle, #a8c898, #5a7a4e); }
+#zg-breath-ring { width: 40px; height: 40px; border-radius: 50%; background: radial-gradient(circle, #a8bfa0, #52634c); }
 #zg-breath-ring.inhale { animation: zg-inhale 4s ease-in-out forwards; }
 #zg-breath-ring.hold   { animation: zg-hold   2s ease forwards; }
 #zg-breath-ring.exhale { animation: zg-exhale 6s ease-in-out forwards; }
-@keyframes zg-inhale { 0% { transform:scale(1); box-shadow:0 0 0 0 rgba(90,122,78,0.3); } 100% { transform:scale(1.9); box-shadow:0 0 0 18px rgba(90,122,78,0); } }
+@keyframes zg-inhale { 0% { transform:scale(1); box-shadow:0 0 0 0 rgba(82,99,76,0.3); } 100% { transform:scale(1.9); box-shadow:0 0 0 18px rgba(82,99,76,0); } }
 @keyframes zg-hold   { 0%,100% { transform:scale(1.9); } }
 @keyframes zg-exhale { 0% { transform:scale(1.9); } 100% { transform:scale(1); } }
 #zg-breath-word  { font-size:0.82rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--zg-sage); margin-bottom:2px; }
@@ -155,7 +155,7 @@ permalink: /zen-garden/
 #zg-fs-wrap:-webkit-full-screen,
 #zg-fs-wrap.zg-simulated-fullscreen {
   display:flex; flex-direction:column;
-  background:#faf5ec; overflow:hidden;
+  background:#fffdf8; overflow:hidden;
 }
 /* iOS Safari simulated fullscreen covers the full viewport */
 #zg-fs-wrap.zg-simulated-fullscreen {
@@ -200,14 +200,14 @@ permalink: /zen-garden/
 .zg-hud-bar {
   pointer-events:all; display:flex; flex-wrap:wrap;
   align-items:center; gap:6px; padding:8px 12px;
-  background:rgba(250,245,236,0.92); backdrop-filter:blur(6px);
+  background:rgba(255,253,248,0.92); backdrop-filter:blur(6px);
 }
-.zg-hud-bar.top    { border-bottom:1px solid rgba(196,160,96,0.3); }
-.zg-hud-bar.bottom { border-top:1px solid rgba(196,160,96,0.3); margin-top:auto; justify-content:space-between; }
+.zg-hud-bar.top    { border-bottom:1px solid rgba(221,210,191,0.3); }
+.zg-hud-bar.bottom { border-top:1px solid rgba(221,210,191,0.3); margin-top:auto; justify-content:space-between; }
 .zg-hud-spacer { flex:1; }
 .zg-hud-bar .zg-btn { padding:6px 11px; font-size:0.78rem; }
-#zg-fs-exit { background:#fff8ee; border-color:#c4a060; color:#4e3a1e; font-weight:700; }
-#zg-fs-exit:hover { background:#f0e6cc; }
+#zg-fs-exit { background:#fffdf8; border-color:#ddd2bf; color:#5d4a33; font-weight:700; }
+#zg-fs-exit:hover { background:#efe7d8; }
 
 /* â”€â”€ Mobile â”€â”€ */
 @media (max-width:640px) {
@@ -268,7 +268,7 @@ permalink: /zen-garden/
         <div class="zg-tool-group">
           <button class="zg-btn zg-ghost" id="zg-clear">&#10005; New Garden</button>
           <button class="zg-btn zg-ghost" id="zg-save-img">&#8681; Save to device</button>
-          <button class="zg-btn" id="zg-fullscreen-enter" style="border-color:#5a7a4e;color:#5a7a4e;">&#9974; Full Screen</button>
+          <button class="zg-btn" id="zg-fullscreen-enter" style="border-color:#52634c;color:#52634c;">&#9974; Full Screen</button>
         </div>
       </div>
 
@@ -365,23 +365,23 @@ permalink: /zen-garden/
   offCtx.scale(DPR, DPR);
 
   /* â”€â”€ Colours â”€â”€ */
-  const SAND_LIGHT = '#d9bc90';
-  const SAND_BASE  = '#c9a870';
-  const RAKE_COLOR = 'rgba(100, 72, 28, 0.42)';
+  const SAND_LIGHT = '#e0d0ae';
+  const SAND_BASE  = '#e3d5b8';
+  const RAKE_COLOR = 'rgba(138, 111, 77, 0.42)';
   const NUM_TINES  = 7;
   const TINE_SPACE = 9;
 
   /* â”€â”€ Draw background â”€â”€ */
   function drawBackground(c) {
     const grad = c.createLinearGradient(0, 0, W, H);
-    grad.addColorStop(0,   '#dcc898');
+    grad.addColorStop(0,   '#e9dfca');
     grad.addColorStop(0.4, SAND_BASE);
-    grad.addColorStop(1,   '#b08450');
+    grad.addColorStop(1,   '#b07a5b');
     c.fillStyle = grad; c.fillRect(0, 0, W, H);
     c.save();
     for (let i = 0; i < 2200; i++) {
       const gx = Math.random()*W, gy = Math.random()*H, gs = Math.random()*2+0.5;
-      c.fillStyle = Math.random()>0.5 ? 'rgba(255,230,160,0.13)' : 'rgba(100,60,0,0.10)';
+      c.fillStyle = Math.random()>0.5 ? 'rgba(255,230,160,0.13)' : 'rgba(138,111,77,0.10)';
       c.fillRect(gx, gy, gs, gs);
     }
     c.restore();
@@ -453,7 +453,7 @@ permalink: /zen-garden/
   function smooth(x, y) {
     offCtx.save();
     const grad=offCtx.createRadialGradient(x,y,0,x,y,28);
-    grad.addColorStop(0,SAND_BASE); grad.addColorStop(0.5,SAND_LIGHT); grad.addColorStop(1,'rgba(201,168,112,0)');
+    grad.addColorStop(0,SAND_BASE); grad.addColorStop(0.5,SAND_LIGHT); grad.addColorStop(1,'rgba(227,213,184,0)');
     offCtx.fillStyle=grad; offCtx.beginPath(); offCtx.arc(x,y,28,0,Math.PI*2); offCtx.fill();
     redrawStones(offCtx); offCtx.restore(); renderFrame();
   }
@@ -567,7 +567,7 @@ permalink: /zen-garden/
     let r=0;
     const step=()=>{
       if (r>=maxR) return; r+=3; renderFrame();
-      ctx.save(); ctx.strokeStyle='rgba(100,72,28,0.3)'; ctx.lineWidth=1.2;
+      ctx.save(); ctx.strokeStyle='rgba(138,111,77,0.3)'; ctx.lineWidth=1.2;
       ctx.beginPath(); ctx.arc(cx,cy,r,0,Math.PI*2); ctx.stroke();
       ctx.globalAlpha=Math.max(0,1-r/maxR); ctx.restore();
       requestAnimationFrame(step);
