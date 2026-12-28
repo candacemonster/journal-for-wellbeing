@@ -9,6 +9,9 @@ excerpt: "Writing about the hard thing for fifteen minutes a day can help, a lit
 date: 2026-11-29 09:30:00 +0000
 featured: false
 hidden: false
+image: "https://images.pexels.com/photos/5425609/pexels-photo-5425609.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Anna Tarazevich on Pexels"
+image_credit_url: "https://www.pexels.com/photo/handwriting-a-note-with-an-ink-pen-5425609/"
 ---
 
 I used to think journaling had to feel good to count. The first time I wrote about something hard, I felt worse, not better, and I almost quit. The page did not soothe me. It stirred me up. I closed the notebook and decided writing was not for me.

@@ -2,6 +2,7 @@
 layout: page
 title: Contact
 permalink: /contact/
+no_ads: true
 ---
 
 If you'd like to get in touch, use the form below or email [journalforwellbeing@gmail.com](mailto:journalforwellbeing@gmail.com) directly.

@@ -2,6 +2,7 @@
 layout: page
 title: "Privacy Policy"
 permalink: /privacy-policy/
+no_ads: true
 ---
 
 ## Privacy Policy
@@ -12,7 +13,7 @@ Journal for Wellbeing values your privacy. This policy explains what information
 
 ### 1. Cookies
 
-This site uses cookies, small text files stored in your browser, to serve advertising and analyze traffic. A cookie consent notice is shown on your first visit. You may accept or decline non-essential cookies at any time.
+This site uses cookies, small text files stored in your browser, to serve advertising and analyze traffic. Where required, a Google consent message may ask for your choices about advertising and analytics cookies. You can also manage cookies in your browser settings.
 
 **Types of cookies used on this site:**
 
@@ -21,7 +22,6 @@ This site uses cookies, small text files stored in your browser, to serve advert
 | Essential | Basic site function (none currently set by this site itself) | None |
 | Analytics | Understand traffic patterns (pages visited, session length) | Google Analytics (GA4) |
 | Advertising | Serve and personalize ads based on your interests and browsing history | Google AdSense |
-| Comments | Load and display post comments, prevent spam | Disqus |
 
 ### 2. Google AdSense & Advertising
 
@@ -42,7 +42,7 @@ If you are located in the European Economic Area, the United Kingdom, or Califor
 
 - Access, correct, or delete personal data we hold about you.
 - Object to or restrict how your data is processed.
-- Withdraw consent for non-essential cookies at any time (use the "Decline" option in the cookie banner or clear your browser cookies).
+- Withdraw consent for non-essential cookies at any time through the choices in the Google consent message, when it is shown, or by clearing your browser cookies.
 
 Apart from contact form submissions (see section 5), this site does not directly collect personal data, and it does not sell personal data. For data held by Google (Analytics or AdSense), please refer to [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -50,7 +50,6 @@ Apart from contact form submissions (see section 5), this site does not directly
 
 This site uses a small number of third-party services:
 
-- **Disqus** provides the comment section on posts. When comments load, Disqus may set cookies and collect data such as your IP address, browser information, and any comment you post, under the [Disqus Privacy Policy](https://help.disqus.com/en/articles/1717103-disqus-privacy-policy).
 - **Formspree** processes the contact form. If you send a message, the name, email address, and message you enter are transmitted through Formspree so the site owner can read and reply to them. They are used only to respond to your message. See the [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy).
 - **Cloudflare** provides hosting, security, and traffic measurement for this site and may process technical data such as IP addresses and request information under the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 

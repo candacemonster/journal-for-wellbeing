@@ -32,6 +32,9 @@ post_class: post-template
     {% endif %}
     <!-- Hero image always loads eagerly, it is the LCP element -->
     <img class="featured-image" src="{{ img_src }}" alt="{{ page.title }}" width="1000" height="750" fetchpriority="high" decoding="async">
+    {% if page.image_credit %}
+    <p class="jw-image-credit">{% if page.image_credit_url %}<a href="{{ page.image_credit_url }}" target="_blank" rel="noopener noreferrer">{{ page.image_credit }}</a>{% else %}{{ page.image_credit }}{% endif %}</p>
+    {% endif %}
   {% endif %}
 
   <div class="article-post">
@@ -133,7 +136,7 @@ post_class: post-template
       {% for rpost in related limit:3 %}
       <a href="{{ rpost.url | relative_url }}" class="jw-related-item">
         {% if rpost.image %}
-        <img src="{{ site.baseurl }}/{{ rpost.image }}" alt="{{ rpost.title }}" width="800" height="500" loading="lazy" decoding="async">
+        <img src="{% if rpost.image contains '://' %}{{ rpost.image }}{% else %}{{ site.baseurl }}/{{ rpost.image }}{% endif %}" alt="{{ rpost.title }}" width="800" height="500" loading="lazy" decoding="async">
         {% endif %}
         <span class="jw-related-title">{{ rpost.title }}</span>
         <span class="jw-related-date">{{ rpost.date | date: "%-d %b %Y" }}</span>
@@ -157,12 +160,6 @@ post_class: post-template
 
 </article>
 
-<!-- Comments -->
-{% if page.comments != false %}
-  <div id="comments" class="jw-post">
-    {% include disqus.html %}
-  </div>
-{% endif %}
 
 <!-- Structured Data for Reviews -->
 {% if page.rating %}

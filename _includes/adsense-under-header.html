@@ -6,6 +6,27 @@
     data-ad-client="{{ site.adsense-data-ad-client }}"
     data-ad-slot="{{ site.adsense-data-ad-slot }}"></ins>
   <script>
-    (adsbygoogle = window.adsbygoogle || []).push({});
+    (function() {
+      var slot = document.currentScript.previousElementSibling;
+      var desktopOnly = {% if include.desktop_only %}true{% else %}false{% endif %};
+      function loadAd() {
+        if (!slot || slot.dataset.adRequested === 'true') return;
+        slot.dataset.adRequested = 'true';
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      }
+      if (!desktopOnly || window.matchMedia('(min-width: 768px)').matches) {
+        loadAd();
+      } else {
+        var query = window.matchMedia('(min-width: 768px)');
+        var onChange = function(event) {
+          if (event.matches) {
+            loadAd();
+            if (query.removeEventListener) query.removeEventListener('change', onChange);
+          }
+        };
+        if (query.addEventListener) query.addEventListener('change', onChange);
+        else if (query.addListener) query.addListener(onChange);
+      }
+    })();
   </script>
 {% endif %}

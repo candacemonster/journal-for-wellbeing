@@ -9,6 +9,9 @@ excerpt: "Some of us are still serving a sentence for something we did years ago
 date: 2026-12-15 09:30:00 +0000
 featured: false
 hidden: false
+image: "https://images.pexels.com/photos/1477836/pexels-photo-1477836.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Johannes Plenio on Pexels"
+image_credit_url: "https://www.pexels.com/photo/calm-body-of-water-1477836/"
 ---
 
 There is a particular kind of tired that comes from carrying an old mistake around. Not a fresh one. An old one. The sharp thing you said to someone you loved. The year you did not show up the way you wanted to. The decision you made with the information you had, which turned out to be the wrong information, or not enough of it.

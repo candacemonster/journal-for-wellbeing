@@ -4,7 +4,9 @@ title: "What Should I Not Write in My Journal for Wellbeing?"
 author: willow_pages
 categories: [journal, wellbeing]
 tags: [mental-health, self-care, rumination, emotional-regulation, journaling, boundaries]
-image: assets/images/journaling 7.jpg
+image: "https://images.pexels.com/photos/6721309/pexels-photo-6721309.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Ushindi Namegabe on Pexels"
+image_credit_url: "https://www.pexels.com/photo/a-person-holding-a-gray-leather-cover-6721309/"
 description: "Not all journaling patterns support your wellbeing. Learn what kinds of writing leave you more stuck or self-critical, and how to adjust your practice."
 excerpt: "Journaling is powerful, but some patterns can leave you more stuck than when you started. Here is what to watch for and how to adjust."
 date: 2026-01-19 08:55:35 +0000

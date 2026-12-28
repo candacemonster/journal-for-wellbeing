@@ -9,6 +9,9 @@ excerpt: "Writing about something hard can stir you up before it settles you. He
 date: 2026-11-29 10:30:00 +0000
 featured: false
 hidden: false
+image: "https://images.pexels.com/photos/7815646/pexels-photo-7815646.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Hanna Pad on Pexels"
+image_credit_url: "https://www.pexels.com/photo/close-up-shot-of-water-droplets-on-a-glass-window-7815646/"
 ---
 
 Sometimes you open the notebook, write three honest lines, and feel worse than before you started.

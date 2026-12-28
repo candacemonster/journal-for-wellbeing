@@ -9,6 +9,9 @@ excerpt: "Most of the research on writing is about writing through the hard thin
 date: 2026-12-01 09:30:00 +0000
 featured: false
 hidden: false
+image: "https://images.pexels.com/photos/1208734/pexels-photo-1208734.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Elias Tigiser on Pexels"
+image_credit_url: "https://www.pexels.com/photo/plants-during-golden-hour-1208734/"
 ---
 
 Almost everything I have shared here about the science of writing has been about writing through the hard things. The last science post in this series walked through the classic studies, the ones where people wrote about their most upsetting experiences for fifteen minutes a day and, months later, went to the doctor less often. That work is real, and it matters. It also has a cost. Writing about something painful can leave you raw for an hour, or a day. For some of us, on some days, that cost is too high.

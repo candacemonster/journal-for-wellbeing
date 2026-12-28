@@ -4,7 +4,9 @@ title: "30 Journal Prompts for Emotional Regulation"
 author: willow_pages
 categories: [journal, prompts]
 tags: [emotional-regulation, mental-health, prompts, self-care, mindfulness, expressive-writing]
-image: assets/images/journaling 4.jpg
+image: "https://images.pexels.com/photos/6019770/pexels-photo-6019770.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Polina on Pexels"
+image_credit_url: "https://www.pexels.com/photo/woman-in-white-tank-top-meditating-on-the-bed-6019770/"
 description: "Emotional regulation is not about forcing yourself to feel better. 30 gentle prompts to notice what is happening inside and expand your options for responding."
 excerpt: "Emotional regulation is not about forcing yourself to feel better. These 30 gentle prompts help you name what is true, explore what you need, and widen your choices, without toxic positivity."
 date: 2026-02-27 10:54:16 +0000

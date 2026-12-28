@@ -2,6 +2,7 @@
 layout: page
 title: "Terms of Use"
 permalink: /terms/
+no_ads: true
 ---
 
 ## Terms of Use

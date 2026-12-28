@@ -18,7 +18,7 @@ comments: false
     <p>A few honest lines have kept me more <em>with</em> myself: through fatigue, health noise, anxiety loops, and the impulse to turn everything into a productivity project. This site just gathers what’s been quietly useful in case it helps you return to your own page.</p>
 
     <h4 class="mt-5">Transparency</h4>
-    <p>Lightweight, privacy-respecting analytics help me see what’s useful (no invasive tracking). Some outbound links may be affiliate (e.g. Bookshop.org, an occasional eBay find). They help cover hosting & domain. Nothing is paywalled. Nothing is secretly sponsored. If that ever changes, it will be labeled plainly.</p>
+    <p>Google Analytics helps me see which posts are useful, and Google AdSense may use cookies to serve advertising. The contact form is processed by Formspree. The Privacy Policy explains these services and the choices available to you. Some outbound links may be affiliate (e.g. Bookshop.org, an occasional eBay find). They help cover hosting & domain. Nothing is paywalled. Nothing is secretly sponsored. If that ever changes, it will be labeled plainly.</p>
 
     <h4 class="mt-5">Who’s behind it</h4>
     <p>It’s mostly one person, but the voice is more “fellow journaler” than “expert.” Posts might sometimes reflect conversations with others, quotes from books, or shared insights from the quiet practice of paying attention. No coaching funnel. No “10x” promise. Pens, pages, repetition. That’s it. The writing here is under the pen name Willow Pages.</p>
@@ -40,7 +40,7 @@ comments: false
     <p>Quote or share short excerpts with a link back. Please don’t repost full articles elsewhere. If you build something from an idea here, a small nod is appreciated.</p>
 
     <p class="text-muted small mt-4">
-      Last updated: November 28, 2026 (content & transparency reviewed).<br>
+      Last updated: December 28, 2026 (content & transparency reviewed).<br>
       © {{ site.time | date: '%Y' }} Journal for Wellbeing.
     </p>
 

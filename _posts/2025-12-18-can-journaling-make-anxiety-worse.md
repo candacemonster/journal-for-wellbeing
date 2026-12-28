@@ -4,7 +4,9 @@ title: "Can Journaling Make Anxiety Worse? How to Adjust"
 author: willow_pages
 categories: [journal, wellbeing]
 tags: [anxiety, mental-health, self-care, emotional-regulation, mindfulness, grounding]
-image: assets/images/journaling 8.jpg
+image: "https://images.pexels.com/photos/13663186/pexels-photo-13663186.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Tom Fisk on Pexels"
+image_credit_url: "https://www.pexels.com/photo/sun-shining-through-dark-clouds-13663186/"
 description: "Journaling is often recommended for anxiety, but it can sometimes spike distress. Learn the warning signs and seven adjustments to make your practice safer."
 excerpt: "Journaling can sometimes increase anxiety rather than ease it. Here is how to recognise the signs and seven adjustments that can help."
 date: 2025-12-18 08:00:10 +0000

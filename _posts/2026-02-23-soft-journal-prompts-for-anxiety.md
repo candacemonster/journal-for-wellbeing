@@ -4,7 +4,9 @@ title: "25 Soft Journal Prompts for Anxious Days"
 author: willow_pages
 categories: [journal, prompts]
 tags: [anxiety, prompts, mental-health, self-care, mindfulness, getting-started]
-image: assets/images/journaling 2.jpg
+image: "https://images.pexels.com/photos/6373354/pexels-photo-6373354.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Monstera Production on Pexels"
+image_credit_url: "https://www.pexels.com/photo/book-with-blank-cover-and-cup-of-coffee-6373354/"
 description: "25 gentle journal prompts for anxious days when you haven't written in a while, each one answerable in just a few lines, no pressure to fix everything at once."
 excerpt: "When anxiety is loud and you haven't journaled in a while, starting again can feel strangely heavy. These 25 prompts are a gentle bridge back, answerable in just a few lines, without fixing everything at once."
 date: 2026-02-23 11:06:04 +0000

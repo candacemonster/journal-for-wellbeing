@@ -1408,6 +1408,23 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
   display: block;
 }
 
+.jw-post .featured-image:has(+ .jw-image-credit) {
+  margin-bottom: 8px;
+}
+
+.jw-image-credit {
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0 0 28px;
+}
+
+.jw-image-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .jw-post-meta-small {
   color: var(--soft);
   font-size: 14px;

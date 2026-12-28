@@ -9,6 +9,9 @@ excerpt: "The way I talk to myself when I mess up would horrify me if I heard so
 date: 2026-11-29 10:00:00 +0000
 featured: false
 hidden: false
+image: "https://images.pexels.com/photos/6830868/pexels-photo-6830868.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by cottonbro studio on Pexels"
+image_credit_url: "https://www.pexels.com/photo/a-person-composing-a-personal-letter-6830868/"
 ---
 
 The way I talk to myself when I mess up would horrify me if I heard someone say it to a friend.

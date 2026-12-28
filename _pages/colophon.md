@@ -2,6 +2,7 @@
 layout: page
 title: Colophon
 permalink: /colophon/
+no_ads: true
 ---
 
 ## Colophon

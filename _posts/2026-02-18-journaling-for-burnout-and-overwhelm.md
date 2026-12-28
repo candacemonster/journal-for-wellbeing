@@ -4,7 +4,9 @@ title: "Journaling for Burnout and Overwhelm: Tiny Practices"
 author: willow_pages
 categories: [journal, wellbeing]
 tags: [burnout, overwhelm, mental-health, self-care, prompts, expressive-writing]
-image: assets/images/journaling 3.jpg
+image: "https://images.pexels.com/photos/6382486/pexels-photo-6382486.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Liza Summer on Pexels"
+image_credit_url: "https://www.pexels.com/photo/sleepy-woman-having-rest-near-window-6382486/"
 description: "When you're burned out, even well-meaning advice can feel like another item on your to-do list. This is a softer approach to journaling with tiny practices for the days when you're too tired to work on yourself, but still want a small place to land."
 excerpt: "When you're burned out, even good advice can feel like too much. Here are gentle, low-effort journaling formats and prompts designed for the days when you're running on empty."
 date: 2026-02-18 10:54:16 +0000

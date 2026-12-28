@@ -4,7 +4,9 @@ title: "How Long Should You Journal? What Research Says"
 author: willow_pages
 categories: [journal, science]
 tags: [journaling, mental-health, wellbeing, habits, expressive-writing, self-care]
-image: assets/images/journaling 5.jpg
+image: "https://images.pexels.com/photos/9029748/pexels-photo-9029748.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Junjira Konsang on Pexels"
+image_credit_url: "https://www.pexels.com/photo/a-person-writing-on-a-notebook-9029748/"
 description: "You don't need long, dramatic journaling sessions to feel the benefits. Here's what research says about how long and how often to write."
 excerpt: "Good news: you don't need long dramatic sessions to feel the benefits. Here's what research suggests about how long and how often to journal for your emotional health."
 date: 2026-02-09 10:44:06 +0000

@@ -134,3 +134,5 @@ If your grief is accompanied by persistent inability to function, thoughts of ha
 If grief is accompanied by depression, [journaling for depression]({{ site.baseurl }}/journaling-for-depression/) addresses the place where these two things overlap. [Journaling for loneliness]({{ site.baseurl }}/journaling-for-loneliness/) can also speak to the particular isolation that grief brings. And if professional support is part of your journey, [keeping a therapy journal between sessions]({{ site.baseurl }}/therapy-journal-between-sessions/) can help.
 
 You are allowed to need more than a page. The page can still be part of it.
+
+> **If you are struggling right now, you are not alone.** In the US, call or text 988. You can also text HOME to 741741 to reach Crisis Text Line. In the UK and Ireland, call Samaritans on 116 123. For support in other countries, visit [findahelpline.org](https://findahelpline.org/).

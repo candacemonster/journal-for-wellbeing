@@ -4,7 +4,9 @@ title: "How to Start Journaling When You Hate Writing"
 author: willow_pages
 categories: [journal, wellbeing]
 tags: [mental-health, getting-started, self-care, voice-journaling, mindfulness, expressive-writing]
-image: assets/images/journaling 6.jpg
+image: "https://images.pexels.com/photos/10992804/pexels-photo-10992804.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by Karl Solano on Pexels"
+image_credit_url: "https://www.pexels.com/photo/recorder-with-earphones-on-a-notebook-10992804/"
 description: "If traditional journaling feels tedious or pressured, there are gentler alternatives that still support mental health: voice notes, micro journaling, and more."
 excerpt: "Journaling can be much broader than pen and paper. If writing feels like a chore, these gentler formats still support mental health without the pressure."
 date: 2026-02-04 08:55:35 +0000

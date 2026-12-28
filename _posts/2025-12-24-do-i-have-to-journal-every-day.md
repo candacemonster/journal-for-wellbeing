@@ -4,7 +4,9 @@ title: "Do I Have to Journal Every Day for It to \"Work\"?"
 author: willow_pages
 categories: [journal, wellbeing]
 tags: [journaling, mental-health, self-care, habits, consistency, getting-started]
-image: assets/images/journaling 9.jpg
+image: "https://images.pexels.com/photos/5124873/pexels-photo-5124873.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&fit=crop"
+image_credit: "Photo by cottonbro studio on Pexels"
+image_credit_url: "https://www.pexels.com/photo/person-writing-on-a-calendar-5124873/"
 description: "The research does not require daily journaling for real benefits. Here is what studies say about how often you actually need to write to feel the difference."
 excerpt: "Missing a day does not mean journaling will not help you. Here is what the research actually says about frequency, and the rhythm that works best."
 date: 2025-12-24 08:35:15 +0000
