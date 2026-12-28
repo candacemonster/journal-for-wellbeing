@@ -189,12 +189,12 @@ layout: default
       <div class="jw-section-head">
         <p class="jw-kicker">wander a little</p>
         <h2>Explore the archive</h2>
-        <p class="jw-section-sub">Every topic from the site, kept. Tap one to browse those stories.</p>
+        <p class="jw-section-sub">The topics readers return to most. Tap one to browse those stories, or <a href="{{ site.baseurl }}/tags/">see every topic</a>.</p>
       </div>
       <div class="jw-tag-cloud">
         {% capture taglist %}{% for tag in site.tags %}{{ tag[1].size | plus: 1000 }}|{{ tag[0] }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
         {% assign sorted_tags = taglist | split: "," | sort | reverse %}
-        {% for entry in sorted_tags %}
+        {% for entry in sorted_tags limit: 14 %}
           {% assign parts = entry | split: "|" %}
           {% assign tag_count = parts[0] | minus: 1000 %}
           {% assign tag_name = parts[1] %}
